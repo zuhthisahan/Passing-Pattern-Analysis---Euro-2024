@@ -1,0 +1,441 @@
+player_id,player_name,first_similar_id,first_similar_name,first_similar_distance,second_similar_id,second_similar_name,second_similar_distance,third_similar_id,third_similar_name,third_similar_distance
+Youri_Tielemans,Youri Tielemans,Yannick_Ferreira_Carrasco,Yannick Ferreira Carrasco,0.8262313070923191,Martín_Zubimendi_Ibáñez,Martín Zubimendi Ibáñez,0.9804994313899665,Mykola_Shaparenko,Mykola Shaparenko,1.0626594186252027
+Marcus_Thuram,Marcus Thuram,Nélson_Cabral_Semedo,Nélson Cabral Semedo,0.8790353975248707,Mario_Pašalić,Mario Pašalić,0.9552872312819904,Kai_Havertz,Kai Havertz,1.0722820029483497
+Memphis_Depay,Memphis Depay,Marcel_Sabitzer,Marcel Sabitzer,0.9198921846315744,Dušan_Tadić,Dušan Tadić,1.075304701469731,Christoph_Baumgartner,Christoph Baumgartner,1.0826345962397952
+Kylian_Mbappé_Lottin,Kylian Mbappé Lottin,Jamal_Musiala,Jamal Musiala,1.3530538441453197,João_Félix_Sequeira,João Félix Sequeira,1.6509347732069442,Leroy_Sané,Leroy Sané,1.6976415280634058
+Adrien_Rabiot,Adrien Rabiot,Luka_Modrić,Luka Modrić,0.9419510498481938,Mateo_Kovačić,Mateo Kovačić,1.1033161443799586,Remo_Freuler,Remo Freuler,1.1119887311255106
+Mikel_Merino_Zazón,Mikel Merino Zazón,Lukáš_Provod,Lukáš Provod,0.9137675483163676,Konrad_Laimer,Konrad Laimer,1.077536083758296,Luka_Modrić,Luka Modrić,1.1819596364081624
+Christian_Dannemann_Eriksen,Christian Dannemann Eriksen,Antoine_Griezmann,Antoine Griezmann,0.7026980607846972,Arda_Güler,Arda Güler,1.0743518954868743,Maximilian_Mittelstädt,Maximilian Mittelstädt,1.1560873739708484
+Leroy_Sané,Leroy Sané,Kai_Havertz,Kai Havertz,0.9744378500016958,Kenan_Yildiz,Kenan Yildiz,1.1372725429995834,Pedro_Lomba_Neto,Pedro Lomba Neto,1.1439992683371791
+Jan_Vertonghen,Jan Vertonghen,Nikola_Milenković,Nikola Milenković,0.8244303972367899,Marin_Pongracic,Marin Pongracic,1.5082909297841363,Berat_Djimsiti,Berat Djimsiti,1.6160812284693704
+Kevin_De_Bruyne,Kevin De Bruyne,Bruno_Miguel_Borges_Fernandes,Bruno Miguel Borges Fernandes,1.2391515236626074,Xavi_Simons,Xavi Simons,1.4409223072948323,Joey_Veerman,Joey Veerman,1.5284546978592308
+Pascal_Groß,Pascal Groß,João_Neves,João Neves,0.7727917214213985,Luka_Sučić,Luka Sučić,1.1551995423207062,Nicolò_Fagioli,Nicolò Fagioli,1.2475853248299806
+Ádám_Lang,Ádám Lang,Márton_Dárdai,Márton Dárdai,2.424582595467292,Kieran_Tierney,Kieran Tierney,2.6158357526097853,Leonidas_Stergiou,Leonidas Stergiou,2.7281129557191033
+Antonio_Rüdiger,Antonio Rüdiger,Granit_Xhaka,Granit Xhaka,0.7547986499188657,Aurélien_Djani_Tchouaméni,Aurélien Djani Tchouaméni,0.9403629544131312,Aymeric_Laporte,Aymeric Laporte,0.972458669394927
+Bernardo_Mota_Veiga_de_Carvalho_e_Silva,Bernardo Mota Veiga de Carvalho e Silva,Kobbie_Mainoo,Kobbie Mainoo,1.0225771263534182,Florian_Wirtz,Florian Wirtz,1.1292355668022942,Bukayo_Saka,Bukayo Saka,1.2995712046964727
+Kyle_Walker,Kyle Walker,Toni_Kroos,Toni Kroos,0.877719232681947,Declan_Rice,Declan Rice,1.3442650124650581,Fabián_Ruiz_Peña,Fabián Ruiz Peña,1.6067959570777541
+John_Stones,John Stones,Marc_Guehi,Marc Guehi,1.1258952208875728,Declan_Rice,Declan Rice,1.3647680429808176,Kléper_Laveran_Lima_Ferreira,Kléper Laveran Lima Ferreira,1.5520158124477217
+José_Luis_Sanmartín_Mato,José Luis Sanmartín Mato,Aleksandar_Mitrović,Aleksandar Mitrović,0.9942745198174444,Žan_Celar,Žan Celar,1.4200317823011326,Ryan_Christie,Ryan Christie,1.4516919509247646
+Romelu_Lukaku_Menama,Romelu Lukaku Menama,Diogo_José_Teixeira_da_Silva,Diogo José Teixeira da Silva,1.0680714429586102,Dennis_Man,Dennis Man,1.1971999716201784,Donyell_Malen,Donyell Malen,1.2257778671726578
+Nathan_Aké,Nathan Aké,Nuno_Mendes,Nuno Mendes,1.0871399042915124,Ricardo_Iván_Rodríguez_Araya,Ricardo Iván Rodríguez Araya,1.1851217935662057,Robert_Andrich,Robert Andrich,1.1899918303604247
+Kieran_Trippier,Kieran Trippier,Marc_Cucurella_Saseta,Marc Cucurella Saseta,0.6116395953969753,Daniel_Carvajal_Ramos,Daniel Carvajal Ramos,0.8565847125412311,Theo_Bernard_François_Hernández,Theo Bernard François Hernández,1.019917129908912
+Marko_Arnautović,Marko Arnautović,Kasper_Dolberg,Kasper Dolberg,0.8174427320422465,Filip_Mladenović,Filip Mladenović,1.2073174401612354,Federico_Chiesa,Federico Chiesa,1.3940806580207505
+Iván_Balliu_Campeny,Iván Balliu Campeny,Ádám_Nagy,Ádám Nagy,0.9926852281347563,Scott_McKenna,Scott McKenna,1.1961679910438356,Bartosz_Slisz,Bartosz Slisz,1.2564245037828055
+Luke_Shaw,Luke Shaw,Sergej_Milinković_Savić,Sergej Milinković-Savić,1.2281695277948461,Mykola_Shaparenko,Mykola Shaparenko,1.3677256015663224,Nedim_Bajrami,Nedim Bajrami,1.3792031442528427
+Jordan_Pickford,Jordan Pickford,Unai_Simón_Mendibil,Unai Simón Mendibil,0.9766808231678434,Martin_Dúbravka,Martin Dúbravka,1.6051817667184909,Bart_Verbruggen,Bart Verbruggen,1.96674781369193
+Álvaro_Borja_Morata_Martín,Álvaro Borja Morata Martín,Orkun_Kökçü,Orkun Kökçü,0.8726440174409935,Juraj_Kucka,Juraj Kucka,0.9947639434726936,Nicola_Zalewski,Nicola Zalewski,1.0893869427437395
+Emre_Can,Emre Can,Konrad_Laimer,Konrad Laimer,0.8053316777368444,Yannick_Ferreira_Carrasco,Yannick Ferreira Carrasco,0.8300461780455455,Matteo_Darmian,Matteo Darmian,0.9400024883530977
+Granit_Xhaka,Granit Xhaka,Nuno_Mendes,Nuno Mendes,0.7281529120681224,Antonio_Rüdiger,Antonio Rüdiger,0.7547986499188657,Aurélien_Djani_Tchouaméni,Aurélien Djani Tchouaméni,0.9535731428662886
+Xherdan_Shaqiri,Xherdan Shaqiri,Scott_McTominay,Scott McTominay,1.4686678059993703,Fabian_Rieder,Fabian Rieder,1.5786263018057163,Eberechi_Eze,Eberechi Eze,1.6122101160406839
+Georginio_Wijnaldum,Georginio Wijnaldum,Mohamed_Zeki_Amdouni,Mohamed Zeki Amdouni,1.5950680284245518,Iván_Balliu_Campeny,Iván Balliu Campeny,1.7423936512389075,Petar_Stojanović,Petar Stojanović,1.8151330335527878
+Pierre_Emile_Højbjerg,Pierre-Emile Højbjerg,Robert_Andrich,Robert Andrich,0.7551286088164403,Jerdy_Schouten,Jerdy Schouten,0.8391062526415048,Nicolas_Seiwald,Nicolas Seiwald,0.8737581532698327
+Oleksandr_Zinchenko,Oleksandr Zinchenko,Kaan_Ayhan,Kaan Ayhan,0.561715415619788,Mykola_Shaparenko,Mykola Shaparenko,0.8516958272067982,András_Schäfer,András Schäfer,0.9915553165551747
+Olivier_Giroud,Olivier Giroud,Artem_Dovbyk,Artem Dovbyk,1.1946990601795957,Lukáš_Haraslín,Lukáš Haraslín,1.727797661215164,Bruno_Petković,Bruno Petković,1.955173549569291
+Scott_McTominay,Scott McTominay,Andriy_Yarmolenko,Andriy Yarmolenko,0.8805029138310854,Nicola_Zalewski,Nicola Zalewski,0.8820037408386708,Ivan_Schranz,Ivan Schranz,1.0432469236006243
+Andrew_Robertson,Andrew Robertson,Alexander_Prass,Alexander Prass,0.9209480958422758,Timi_Elšnik,Timi Elšnik,1.0882738621032575,Petar_Stojanović,Petar Stojanović,1.1585051485326285
+Trent_Alexander_Arnold,Trent Alexander-Arnold,Sergej_Milinković_Savić,Sergej Milinković-Savić,0.9892345468401744,Răzvan_Gabriel_Marin,Răzvan Gabriel Marin,1.0852154885790901,Rúben_Diogo_Da_Silva_Neves,Rúben Diogo Da Silva Neves,1.190218898926414
+Virgil_van_Dijk,Virgil van Dijk,Manuel_Obafemi_Akanji,Manuel Obafemi Akanji,0.74525637298944,Stefan_de_Vrij,Stefan de Vrij,0.8500932492666368,Dayotchanculle_Upamecano,Dayotchanculle Upamecano,0.8878793897923231
+Martin_Dúbravka,Martin Dúbravka,Predrag_Rajković,Predrag Rajković,0.9592521491865761,Dominik_Livaković,Dominik Livaković,1.1422715597757405,Wojciech_Szczęsny,Wojciech Szczęsny,1.2591656526653991
+Mike_Maignan,Mike Maignan,Yann_Sommer,Yann Sommer,0.4412716856135923,Manuel_Neuer,Manuel Neuer,0.8960719204705719,Koen_Casteels,Koen Casteels,0.9338486169666522
+Kasper_Schmeichel,Kasper Schmeichel,Anatolii_Trubin,Anatolii Trubin,0.9262911937072283,Péter_Gulácsi,Péter Gulácsi,1.0032738117937579,Dominik_Livaković,Dominik Livaković,1.123061653713219
+Ezri_Konsa_Ngoyo,Ezri Konsa Ngoyo,Nemanja_Gudelj,Nemanja Gudelj,0.5649303990914619,Marin_Pongracic,Marin Pongracic,1.0817359538152855,Gianluca_Mancini,Gianluca Mancini,1.1001073550302118
+Dušan_Tadić,Dušan Tadić,Fabian_Rieder,Fabian Rieder,0.9009588998668818,Christoph_Baumgartner,Christoph Baumgartner,0.9865068378132286,Cole_Palmer,Cole Palmer,1.0034111514012425
+Ivan_Toney,Ivan Toney,Andraž_Šporar,Andraž Šporar,1.6259520218375543,Jarrod_Bowen,Jarrod Bowen,1.7284535211771066,Martin_Ádám,Martin Ádám,1.8742440014487596
+Declan_Rice,Declan Rice,Rodrigo_Hernández_Cascante,Rodrigo Hernández Cascante,1.158970450143801,Kyle_Walker,Kyle Walker,1.3442650124650581,John_Stones,John Stones,1.3647680429808176
+Andreas_Christensen,Andreas Christensen,Jonathan_Tah,Jonathan Tah,0.7916333057235894,Riccardo_Calafiori,Riccardo Calafiori,0.8458582784401587,Josip_Šutalo,Josip Šutalo,1.0741710954692758
+NGolo_Kanté,N'Golo Kanté,Tijjani_Reijnders,Tijjani Reijnders,0.9375035494243489,Marc_Cucurella_Saseta,Marc Cucurella Saseta,0.9649251882592238,Jerdy_Schouten,Jerdy Schouten,1.0548085399611036
+David_Raya_Martin,David Raya Martin,Patrick_Pentz,Patrick Pentz,1.161893820048281,Anatolii_Trubin,Anatolii Trubin,1.319494060169081,Łukasz_Skorupski,Łukasz Skorupski,1.4372581514709386
+Aleksandar_Mitrović,Aleksandar Mitrović,José_Luis_Sanmartín_Mato,José Luis Sanmartín Mato,0.9942745198174444,Yukhym_Konoplya,Yukhym Konoplya,1.335589145382883,Ryan_Christie,Ryan Christie,1.40191359293317
+Callum_Styles,Callum Styles,Thomas_Delaney,Thomas Delaney,1.6070228627717948,Yukhym_Konoplya,Yukhym Konoplya,1.841295548660082,Timi_Elšnik,Timi Elšnik,1.9065566549454267
+Aymeric_Laporte,Aymeric Laporte,Antonio_Rüdiger,Antonio Rüdiger,0.9724586693949279,Granit_Xhaka,Granit Xhaka,1.3031143669605278,Stefan_de_Vrij,Stefan de Vrij,1.3288655080873382
+Phil_Foden,Phil Foden,Jude_Bellingham,Jude Bellingham,1.2368136606487286,Bernardo_Mota_Veiga_de_Carvalho_e_Silva,Bernardo Mota Veiga de Carvalho e Silva,1.4075090290315637,Vitor_Machado_Ferreira,Vitor Machado Ferreira,1.7194004134840262
+Jules_Koundé,Jules Koundé,Joshua_Kimmich,Joshua Kimmich,0.9963844560812366,Kieran_Trippier,Kieran Trippier,1.1736954944799343,Ferdi_Erenay_Kadıoğlu,Ferdi Erenay Kadıoğlu,1.3062710507430622
+Matteo_Darmian,Matteo Darmian,Lutsharel_Geertruida,Lutsharel Geertruida,0.653561783623049,Yannick_Ferreira_Carrasco,Yannick Ferreira Carrasco,0.6881948537686268,Bryan_Cristante,Bryan Cristante,0.8094586433930656
+Jan_Bednarek,Jan Bednarek,Berat_Djimsiti,Berat Djimsiti,0.7669372592542115,Arlind_Afrim_Ajeti,Arlind Afrim Ajeti,0.9345681322156423,Bogdan_Racovițan,Bogdan Racovițan,1.0627508173491038
+Sebastian_Szymański,Sebastian Szymański,Darius_Dumitru_Olaru,Darius Dumitru Olaru,1.2117434828230595,Lukáš_Provod,Lukáš Provod,1.2265213061475386,Eberechi_Eze,Eberechi Eze,1.2561063283660707
+Tomáš_Souček,Tomáš Souček,Alexander_Prass,Alexander Prass,1.1184410420904913,Andrew_Robertson,Andrew Robertson,1.2324260037572992,Trent_Alexander_Arnold,Trent Alexander-Arnold,1.2425757927541097
+José_Ignacio_Fernández_Iglesias,José Ignacio Fernández Iglesias,Giorgi_Kochorashvili,Giorgi Kochorashvili,0.8232194998708756,Samet_Akaydin,Samet Akaydin,1.0700849053622266,Maximilian_Wöber,Maximilian Wöber,1.2079227400235415
+Bruno_Miguel_Borges_Fernandes,Bruno Miguel Borges Fernandes,Kevin_De_Bruyne,Kevin De Bruyne,1.2391515236626074,João_Pedro_Cavaco_Cancelo,João Pedro Cavaco Cancelo,1.4693739963584862,Joey_Veerman,Joey Veerman,1.4823550850850329
+Rúben_Santos_Gato_Alves_Dias,Rúben Santos Gato Alves Dias,Dayotchanculle_Upamecano,Dayotchanculle Upamecano,0.795396561639885,Stefan_de_Vrij,Stefan de Vrij,0.8219523945921073,Robin_Aime_Robert_Le_Normand,Robin Aime Robert Le Normand,0.9364363454269268
+Cristiano_Ronaldo_dos_Santos_Aveiro,Cristiano Ronaldo dos Santos Aveiro,Pedro_Lomba_Neto,Pedro Lomba Neto,0.9229141223905272,Leandro_Trossard,Leandro Trossard,1.0393917603848424,Roman_Yaremchuk,Roman Yaremchuk,1.0482302967866575
+Mateo_Kovačić,Mateo Kovačić,Konrad_Laimer,Konrad Laimer,1.0255035230742788,Adrien_Rabiot,Adrien Rabiot,1.1033161443799586,Marcelo_Brozović,Marcelo Brozović,1.1814178293813586
+Andrej_Kramarić,Andrej Kramarić,Francisco_Fernandes_Conceição,Francisco Fernandes Conceição,1.0899084450290206,Dan_Ndoye,Dan Ndoye,1.2040649898534452,Jeremy_Doku,Jeremy Doku,1.2786214147054453
+Luka_Modrić,Luka Modrić,Adrien_Rabiot,Adrien Rabiot,0.9419510498481938,Konrad_Laimer,Konrad Laimer,1.175585569315502,Mikel_Merino_Zazón,Mikel Merino Zazón,1.1819596364081624
+Marcelo_Brozović,Marcelo Brozović,Joško_Gvardiol,Joško Gvardiol,0.6332739812689336,João_Maria_Lobo_Alves_Palhinha_Gonçalves,João Maria Lobo Alves Palhinha Gonçalves,0.7171667024829174,Mykola_Shaparenko,Mykola Shaparenko,0.7371772626906278
+Ivan_Perišić,Ivan Perišić,Stuart_Armstrong,Stuart Armstrong,1.1927655647828426,Thomas_Müller,Thomas Müller,1.4148828451130713,Lukáš_Haraslín,Lukáš Haraslín,1.6311374777885401
+Ousmane_Dembélé,Ousmane Dembélé,Lukáš_Haraslín,Lukáš Haraslín,1.2202876978996964,Cody_Mathès_Gakpo,Cody Mathès Gakpo,1.2292510795832459,Ruben_Vargas,Ruben Vargas,1.509090678964333
+Antoine_Griezmann,Antoine Griezmann,Christian_Dannemann_Eriksen,Christian Dannemann Eriksen,0.7026980607846972,Arda_Güler,Arda Güler,1.1254329481739835,Dušan_Tadić,Dušan Tadić,1.1561932555885515
+Thomas_Delaney,Thomas Delaney,Erik_Janža,Erik Janža,1.5200979556247562,Callum_Styles,Callum Styles,1.6070228627717948,Elseid_Hysaj,Elseid Hysaj,1.7867840871014147
+Yussuf_Yurary_Poulsen,Yussuf Yurary Poulsen,John_McGinn,John McGinn,1.1007483699358618,Jarrod_Bowen,Jarrod Bowen,1.2333193820902997,Gianluca_Scamacca,Gianluca Scamacca,1.3853631090498593
+Fabian_Lukas_Schär,Fabian Lukas Schär,Arthur_Theate,Arthur Theate,1.5703826248544441,Tomáš_Holeš,Tomáš Holeš,1.5741943964256548,Andrei_Burcă_Andonie,Andrei Burcă Andonie,1.7235479592957088
+Ricardo_Iván_Rodríguez_Araya,Ricardo Iván Rodríguez Araya,Nathan_Aké,Nathan Aké,1.1851217935662057,Luka_Modrić,Luka Modrić,1.1984221295384152,Arthur_Theate,Arthur Theate,1.2437256167486592
+Breel_Donald_Embolo,Breel-Donald Embolo,Mario_Pašalić,Mario Pašalić,1.0357262450772227,Marcus_Thuram,Marcus Thuram,1.11220400785039,İlkay_Gündoğan,İlkay Gündoğan,1.2453349709040542
+Steven_Zuber,Steven Zuber,José_Diogo_Dalot_Teixeira,José Diogo Dalot Teixeira,1.1590085186434143,Emre_Can,Emre Can,1.3125555225083054,Breel_Donald_Embolo,Breel-Donald Embolo,1.3490034201375591
+Manuel_Obafemi_Akanji,Manuel Obafemi Akanji,Dayotchanculle_Upamecano,Dayotchanculle Upamecano,0.563519409878603,Alessandro_Bastoni,Alessandro Bastoni,0.6512383080034929,Virgil_van_Dijk,Virgil van Dijk,0.74525637298944
+Yann_Sommer,Yann Sommer,Mike_Maignan,Mike Maignan,0.4412716856135923,Manuel_Neuer,Manuel Neuer,0.66052450310657,Gianluigi_Donnarumma,Gianluigi Donnarumma,0.8751024973907381
+Thomas_Müller,Thomas Müller,Ivan_Perišić,Ivan Perišić,1.4148828451130713,Stuart_Armstrong,Stuart Armstrong,1.7063535434377404,Matěj_Jurásek,Matěj Jurásek,1.7629878903575904
+Manuel_Neuer,Manuel Neuer,Gianluigi_Donnarumma,Gianluigi Donnarumma,0.6456300646888756,Yann_Sommer,Yann Sommer,0.66052450310657,Mike_Maignan,Mike Maignan,0.8960719204705719
+Toni_Kroos,Toni Kroos,Kyle_Walker,Kyle Walker,0.877719232681947,Aymeric_Laporte,Aymeric Laporte,1.3343320681313597,Granit_Xhaka,Granit Xhaka,1.4427557635853643
+Joshua_Kimmich,Joshua Kimmich,Theo_Bernard_François_Hernández,Theo Bernard François Hernández,0.9568866928341359,Jules_Koundé,Jules Koundé,0.9963844560812366,Marc_Cucurella_Saseta,Marc Cucurella Saseta,1.1615252234547782
+Sergej_Milinković_Savić,Sergej Milinković-Savić,Trent_Alexander_Arnold,Trent Alexander-Arnold,0.9892345468401744,Lukáš_Provod,Lukáš Provod,1.0004558955894831,Rúben_Diogo_Da_Silva_Neves,Rúben Diogo Da Silva Neves,1.087545151664195
+Filip_Kostić,Filip Kostić,Jarrod_Bowen,Jarrod Bowen,1.4508380954992148,David_Jurásek,David Jurásek,1.5113519705007832,Jan_Mlakar,Jan Mlakar,2.1188303797762917
+Nikola_Milenković,Nikola Milenković,Jan_Vertonghen,Jan Vertonghen,0.8244303972367899,Josip_Šutalo,Josip Šutalo,1.0511027209894581,Wout_Faes,Wout Faes,1.1684675899096313
+Yannick_Ferreira_Carrasco,Yannick Ferreira Carrasco,Matteo_Darmian,Matteo Darmian,0.6881948537686269,Youri_Tielemans,Youri Tielemans,0.8262313070923192,Emre_Can,Emre Can,0.8300461780455456
+Piotr_Zieliński,Piotr Zieliński,Orkun_Kökçü,Orkun Kökçü,1.0735607711357844,Oleksandr_Zinchenko,Oleksandr Zinchenko,1.0821242502812922,Juraj_Kucka,Juraj Kucka,1.176729391788642
+Robert_Lewandowski,Robert Lewandowski,Oleksandr_Tymchyk,Oleksandr Tymchyk,1.1919361392385694,Jakub_Piotrowski,Jakub Piotrowski,1.6831932911005412,Che_Adams,Che Adams,1.7113589524483148
+Wojciech_Szczęsny,Wojciech Szczęsny,Predrag_Rajković,Predrag Rajković,1.2145531593087315,Martin_Dúbravka,Martin Dúbravka,1.2591656526653991,Dominik_Livaković,Dominik Livaković,1.4805971423209587
+Daniel_Carvajal_Ramos,Daniel Carvajal Ramos,Kieran_Trippier,Kieran Trippier,0.8565847125412311,João_Pedro_Cavaco_Cancelo,João Pedro Cavaco Cancelo,0.8865367627879434,Marc_Cucurella_Saseta,Marc Cucurella Saseta,0.9987198315887286
+Kasper_Dolberg,Kasper Dolberg,Marko_Arnautović,Marko Arnautović,0.8174427320422465,Filip_Mladenović,Filip Mladenović,0.9621012553546371,Romano_Schmid,Romano Schmid,1.5325359240613565
+Andrija_Živković,Andrija Živković,Federico_Dimarco,Federico Dimarco,0.760221511953817,Joakim_Mæhle,Joakim Mæhle,0.7693057600992829,Ivan_Schranz,Ivan Schranz,0.845801907514299
+Luka_Jović,Luka Jović,László_Bénes,László Bénes,0.8662294123718471,Heorhii_Tsitaishvili,Heorhii Tsitaishvili,1.163372136142881,Andreas_Skov_Olsen,Andreas Skov Olsen,1.2029161450546173
+Milos_Veljkovic,Milos Veljkovic,Samet_Akaydin,Samet Akaydin,0.5293460128092821,Jannik_Vestergaard,Jannik Vestergaard,0.9851949789195349,Arthur_Theate,Arthur Theate,1.0510291751876537
+Nélson_Cabral_Semedo,Nélson Cabral Semedo,Mario_Pašalić,Mario Pašalić,0.8034741879929879,Marcus_Thuram,Marcus Thuram,0.8790353975248707,Kai_Havertz,Kai Havertz,0.8825527410074587
+Jan_Oblak,Jan Oblak,Florin_Constantin_Niţă,Florin Constantin Niţă,0.8069150004968516,Giorgi_Mamardashvili,Giorgi Mamardashvili,0.8414262390935466,Fehmi_Mert_Günok,Fehmi Mert Günok,0.9226289508681217
+Fabián_Ruiz_Peña,Fabián Ruiz Peña,Rodrigo_Hernández_Cascante,Rodrigo Hernández Cascante,1.1626789810221714,Granit_Xhaka,Granit Xhaka,1.2207765230129084,NGolo_Kanté,N'Golo Kanté,1.2679084988785085
+Mikel_Oyarzabal_Ugarte,Mikel Oyarzabal Ugarte,Pedro_Lomba_Neto,Pedro Lomba Neto,0.9371132120004562,Leandro_Trossard,Leandro Trossard,0.9762278837435739,Cristiano_Ronaldo_dos_Santos_Aveiro,Cristiano Ronaldo dos Santos Aveiro,1.1157463639844798
+Saša_Lukić,Saša Lukić,Amadou_Onana,Amadou Onana,1.0617125924298092,Callum_McGregor,Callum McGregor,1.1402885440057948,Jorge_Luiz_Frello_Filho,Jorge Luiz Frello Filho,1.1732547007886895
+Theo_Bernard_François_Hernández,Theo Bernard François Hernández,Marc_Cucurella_Saseta,Marc Cucurella Saseta,0.5222942075995586,Joshua_Kimmich,Joshua Kimmich,0.9568866928341359,Kieran_Trippier,Kieran Trippier,1.019917129908912
+Ferrán_Torres_García,Ferrán Torres García,Ruben_Vargas,Ruben Vargas,1.2496972000631645,Patrik_Schick,Patrik Schick,1.3444409729288154,Josip_Juranović,Josip Juranović,1.4435241061440791
+Rodrigo_Hernández_Cascante,Rodrigo Hernández Cascante,Declan_Rice,Declan Rice,1.158970450143801,Fabián_Ruiz_Peña,Fabián Ruiz Peña,1.1626789810221714,Jerdy_Schouten,Jerdy Schouten,1.2676448263963906
+Stanislav_Lobotka,Stanislav Lobotka,Robert_Andrich,Robert Andrich,0.7414695453548416,Jonathan_Tah,Jonathan Tah,0.8883837378307453,Pierre_Emile_Højbjerg,Pierre-Emile Højbjerg,0.9287583471356826
+Jesús_Navas_González,Jesús Navas González,Oleksandr_Tymchyk,Oleksandr Tymchyk,1.0000624378887046,Romano_Schmid,Romano Schmid,1.0557105423349318,Georges_Mikautadze,Georges Mikautadze,1.0576312957545742
+Lorenzo_Pellegrini,Lorenzo Pellegrini,Arda_Güler,Arda Güler,1.098189415024345,Victor_Bernth_Kristansen,Victor Bernth Kristansen,1.2215231758739946,Kacper_Urbanski,Kacper Urbanski,1.25435893055748
+Stephan_El_Shaarawy,Stephan El Shaarawy,Viktor_Tsygankov,Viktor Tsygankov,1.8560767294459586,Arbër_Hoxha,Arbër Hoxha,1.8856842304179047,Andrea_Cambiaso,Andrea Cambiaso,1.9186298255013856
+Remo_Freuler,Remo Freuler,Nicolas_Seiwald,Nicolas Seiwald,0.9144802819505427,Robert_Andrich,Robert Andrich,0.9632337386215398,Tijjani_Reijnders,Tijjani Reijnders,1.0445877720633516
+Timothy_Castagne,Timothy Castagne,Peter_Pekarík,Peter Pekarík,1.1875470320141188,Josip_Stanišić,Josip Stanišić,1.2414230074805985,Mert_Müldür,Mert Müldür,1.2473435517146656
+Milan_Škriniar,Milan Škriniar,Jannik_Vestergaard,Jannik Vestergaard,0.7921105758291981,Alessandro_Bastoni,Alessandro Bastoni,0.8897621413273867,Samet_Akaydin,Samet Akaydin,0.9831617408132562
+Bryan_Cristante,Bryan Cristante,Matteo_Darmian,Matteo Darmian,0.8094586433930656,Ivan_Ilić,Ivan Ilić,0.8401692651731298,Mykola_Shaparenko,Mykola Shaparenko,0.88516541121872
+Gianluca_Mancini,Gianluca Mancini,Ylber_Ramadani,Ylber Ramadani,0.8814789214672387,Nemanja_Gudelj,Nemanja Gudelj,0.901649239766819,Anzor_Mekvabishvili,Anzor Mekvabishvili,0.9650478461857555
+João_Pedro_Cavaco_Cancelo,João Pedro Cavaco Cancelo,Daniel_Carvajal_Ramos,Daniel Carvajal Ramos,0.8865367627879436,Ferdi_Erenay_Kadıoğlu,Ferdi Erenay Kadıoğlu,1.017754648802612,Denzel_Dumfries,Denzel Dumfries,1.1074925627168162
+Jorge_Luiz_Frello_Filho,Jorge Luiz Frello Filho,Amadou_Onana,Amadou Onana,0.46635057569723914,Nicolò_Barella,Nicolò Barella,0.5653512146047472,Morten_Hjulmand,Morten Hjulmand,0.8072985873077184
+Elseid_Hysaj,Elseid Hysaj,Attila_Szalai,Attila Szalai,1.1555271964852565,Marius_Mihai_Marin,Marius Mihai Marin,1.3721984495246307,Endre_Botka,Endre Botka,1.3879207889886669
+Gianluigi_Donnarumma,Gianluigi Donnarumma,Manuel_Neuer,Manuel Neuer,0.6456300646888756,Yann_Sommer,Yann Sommer,0.8751024973907381,Mike_Maignan,Mike Maignan,0.9433743268407828
+Hakan_Çalhanoğlu,Hakan Çalhanoğlu,Vitor_Machado_Ferreira,Vitor Machado Ferreira,0.9283081327177273,Nicolò_Barella,Nicolò Barella,1.0366606875225062,Jorge_Luiz_Frello_Filho,Jorge Luiz Frello Filho,1.1858596829737995
+Patrik_Schick,Patrik Schick,Václav_Černý,Václav Černý,1.189862678901285,Ruben_Vargas,Ruben Vargas,1.2902168155754186,Romano_Schmid,Romano Schmid,1.2911958196314646
+Christian_Nørgaard,Christian Nørgaard,Mykola_Shaparenko,Mykola Shaparenko,1.069406970702985,Lukáš_Provod,Lukáš Provod,1.0786415251052852,Sergej_Milinković_Savić,Sergej Milinković-Savić,1.1209146254975992
+Berat_Djimsiti,Berat Djimsiti,Jan_Bednarek,Jan Bednarek,0.7669372592542115,Merih_Demiral,Merih Demiral,1.17844225591539,Arlind_Afrim_Ajeti,Arlind Afrim Ajeti,1.1919943760739948
+Federico_Chiesa,Federico Chiesa,Ianis_Hagi,Ianis Hagi,0.9535512355978896,Marcel_Sabitzer,Marcel Sabitzer,1.0647340309243052,Dennis_Man,Dennis Man,1.089885701428581
+Ádám_Nagy,Ádám Nagy,Jakub_Moder,Jakub Moder,0.648767046394716,Scott_McKenna,Scott McKenna,0.9573069981544141,Iván_Balliu_Campeny,Iván Balliu Campeny,0.9926852281347563
+Alessandro_Bastoni,Alessandro Bastoni,Dayotchanculle_Upamecano,Dayotchanculle Upamecano,0.5855181600034136,Robin_Aime_Robert_Le_Normand,Robin Aime Robert Le Normand,0.5878036832300445,Manuel_Obafemi_Akanji,Manuel Obafemi Akanji,0.6512383080034929
+Qazim_Laçi,Qazim Laçi,David_Raum,David Raum,1.0446985670882405,Scott_McTominay,Scott McTominay,1.171381980514805,Florinel_Teodor_Coman,Florinel Teodor Coman,1.3830012773046945
+Lasha_Dvali,Lasha Dvali,Guram_Kashia,Guram Kashia,0.8795615683174022,Jan_Bednarek,Jan Bednarek,1.1478268406837373,Berat_Djimsiti,Berat Djimsiti,1.2470801878857865
+Adam_Buksa,Adam Buksa,Yunus_Akgün,Yunus Akgün,1.3063200926639358,Vitalii_Mykolenko,Vitalii Mykolenko,2.358704269531194,Artem_Dovbyk,Artem Dovbyk,2.3623766328987017
+Bruno_Petković,Bruno Petković,Donyell_Malen,Donyell Malen,1.0001911684177385,Khvicha_Kvaratskhelia,Khvicha Kvaratskhelia,1.1033188307087454,Rafael_Alexandre_Conceição_Leão,Rafael Alexandre Conceição Leão,1.3693962175362326
+Stefan_de_Vrij,Stefan de Vrij,Rúben_Santos_Gato_Alves_Dias,Rúben Santos Gato Alves Dias,0.8219523945921073,Virgil_van_Dijk,Virgil van Dijk,0.8500932492666368,Dayotchanculle_Upamecano,Dayotchanculle Upamecano,0.9184900971172544
+Thomas_Strakosha,Thomas Strakosha,Fehmi_Mert_Günok,Fehmi Mert Günok,0.7758734771528315,Jan_Oblak,Jan Oblak,1.0048921293124735,Jindřich_Staněk,Jindřich Staněk,1.3027749206336836
+Silvan_Widmer,Silvan Widmer,Anthony_Ralston,Anthony Ralston,1.1815974534326774,Andrei_Florin_Ratiu,Andrei Florin Ratiu,1.3108714653091473,Alexander_Prass,Alexander Prass,1.413575104928996
+Antonín_Barák,Antonín Barák,Václav_Černý,Václav Černý,1.3344796476565852,Tomáš_Suslov,Tomáš Suslov,1.3718129158336034,Randal_Kolo_Muani,Randal Kolo Muani,1.3946203996543072
+Wout_Weghorst,Wout Weghorst,Georges_Mikautadze,Georges Mikautadze,1.502013879819242,Jonas_Older_Wind,Jonas Older Wind,1.7119971569055303,Róbert_Boženík,Róbert Boženík,1.798898922190541
+Guram_Kashia,Guram Kashia,Lasha_Dvali,Lasha Dvali,0.8795615683174022,Radu_Drăgușin,Radu Drăgușin,1.0316075055491174,Jaka_Bijol,Jaka Bijol,1.087736238222505
+Lukáš_Haraslín,Lukáš Haraslín,Ousmane_Dembélé,Ousmane Dembélé,1.2202876978996964,Cody_Mathès_Gakpo,Cody Mathès Gakpo,1.3510154532657217,Artem_Dovbyk,Artem Dovbyk,1.422026144701541
+Przemysław_Frankowski,Przemysław Frankowski,Petar_Stojanović,Petar Stojanović,0.9060672073286705,Alexander_Prass,Alexander Prass,0.9551233592069415,Nicolae_Claudiu_Stanciu,Nicolae Claudiu Stanciu,1.0405096529039035
+Taras_Wiktorowicz_Romanczuk,Taras Wiktorowicz Romanczuk,Yusuf_Yazıcı,Yusuf Yazıcı,1.1530016717595606,Sandro_Altunashvili,Sandro Altunashvili,1.4866778347679968,Volodymyr_Brazhko,Volodymyr Brazhko,1.5287087910028774
+Filip_Mladenović,Filip Mladenović,Kasper_Dolberg,Kasper Dolberg,0.9621012553546366,Marko_Arnautović,Marko Arnautović,1.2073174401612352,Romano_Schmid,Romano Schmid,1.3590865714367504
+Maximilian_Wöber,Maximilian Wöber,Ladislav_Krejčí,Ladislav Krejčí,0.7928991150964141,Jakub_Moder,Jakub Moder,0.8373522277810775,Giorgi_Kochorashvili,Giorgi Kochorashvili,0.8851872678382012
+Václav_Černý,Václav Černý,Patrik_Schick,Patrik Schick,1.189862678901285,Mattia_Zaccagni,Mattia Zaccagni,1.2694017033579248,Antonín_Barák,Antonín Barák,1.3344796476565852
+Denzel_Dumfries,Denzel Dumfries,Maximilian_Mittelstädt,Maximilian Mittelstädt,0.859225962014103,João_Pedro_Cavaco_Cancelo,João Pedro Cavaco Cancelo,1.1074925627168162,Andrija_Živković,Andrija Živković,1.2438183118803536
+Nicolò_Barella,Nicolò Barella,Jorge_Luiz_Frello_Filho,Jorge Luiz Frello Filho,0.5653512146047472,Amadou_Onana,Amadou Onana,0.6833348913099729,Nicolas_Seiwald,Nicolas Seiwald,0.7212377572331884
+Kingsley_Coman,Kingsley Coman,Arbër_Hoxha,Arbër Hoxha,2.081238396199616,Dodi_Lukebakio,Dodi Lukebakio,2.1560401299469314,Leroy_Sané,Leroy Sané,2.2167659456593105
+Jonathan_Tah,Jonathan Tah,Andreas_Christensen,Andreas Christensen,0.7916333057235894,Stanislav_Lobotka,Stanislav Lobotka,0.8883837378307453,Riccardo_Calafiori,Riccardo Calafiori,0.9622455423275125
+Koen_Casteels,Koen Casteels,Mike_Maignan,Mike Maignan,0.9338486169666522,Diogo_Meireles_Costa,Diogo Meireles Costa,1.165157665433215,Altay_Bayındır,Altay Bayındır,1.1927603050411109
+Joachim_Andersen,Joachim Andersen,Alessandro_Bastoni,Alessandro Bastoni,1.1360581036196795,Milan_Škriniar,Milan Škriniar,1.224361802898906,Giovanni_Di_Lorenzo,Giovanni Di Lorenzo,1.2578027890821233
+Steven_Bergwijn,Steven Bergwijn,José_Diogo_Dalot_Teixeira,José Diogo Dalot Teixeira,1.5059826257409843,Chris_Führich,Chris Führich,1.5920714726667538,Marcus_Thuram,Marcus Thuram,1.6761556134924085
+Bartosz_Salamon,Bartosz Salamon,Waldemar_Anton,Waldemar Anton,1.9369209215375196,Willi_Orban,Willi Orban,2.18648665785889,Paweł_Dawidowicz,Paweł Dawidowicz,2.2411087958157925
+Arlind_Afrim_Ajeti,Arlind Afrim Ajeti,Radu_Drăgușin,Radu Drăgușin,0.6873150440775494,Merih_Demiral,Merih Demiral,0.7591440280126548,Jan_Bednarek,Jan Bednarek,0.9345681322156423
+Michael_Gregoritsch,Michael Gregoritsch,Patrick_Wimmer,Patrick Wimmer,1.3351429300308406,Álvaro_Borja_Morata_Martín,Álvaro Borja Morata Martín,1.448719816714458,Eberechi_Eze,Eberechi Eze,1.5397864707005082
+Konrad_Laimer,Konrad Laimer,Emre_Can,Emre Can,0.8053316777368444,Yannick_Ferreira_Carrasco,Yannick Ferreira Carrasco,0.9791480768216319,Mateo_Kovačić,Mateo Kovačić,1.0255035230742788
+Willi_Orban,Willi Orban,Radu_Drăgușin,Radu Drăgușin,0.9421737816023886,Merih_Demiral,Merih Demiral,1.1192470574880535,Arlind_Afrim_Ajeti,Arlind Afrim Ajeti,1.1292000999264973
+Marcel_Sabitzer,Marcel Sabitzer,Memphis_Depay,Memphis Depay,0.9198921846315744,Federico_Chiesa,Federico Chiesa,1.0647340309243052,Dennis_Man,Dennis Man,1.1205291350153843
+Dayotchanculle_Upamecano,Dayotchanculle Upamecano,Robin_Aime_Robert_Le_Normand,Robin Aime Robert Le Normand,0.5526039455447995,Manuel_Obafemi_Akanji,Manuel Obafemi Akanji,0.563519409878603,Alessandro_Bastoni,Alessandro Bastoni,0.5855181600034136
+Péter_Gulácsi,Péter Gulácsi,Kasper_Schmeichel,Kasper Schmeichel,1.0032738117937579,Anatolii_Trubin,Anatolii Trubin,1.259897710361202,Dominik_Livaković,Dominik Livaković,1.3763310965660873
+Waldemar_Anton,Waldemar Anton,Ryan_Porteous,Ryan Porteous,1.39454962062083,Willi_Orban,Willi Orban,1.5378842442888463,Radu_Drăgușin,Radu Drăgușin,1.648802627805655
+Niclas_Füllkrug,Niclas Füllkrug,Andraž_Šporar,Andraž Šporar,1.6889465975803466,Karol_Świderski,Karol Świderski,2.004927106192929,Bruno_Petković,Bruno Petković,2.141341889511382
+Morten_Hjulmand,Morten Hjulmand,Jorge_Luiz_Frello_Filho,Jorge Luiz Frello Filho,0.8072985873077184,Amadou_Onana,Amadou Onana,0.9637089119838559,Nicolò_Barella,Nicolò Barella,1.0548337338907305
+Ante_Budimir,Ante Budimir,Mojmír_Chytil,Mojmír Chytil,2.15406956212396,Benjamin_Verbič,Benjamin Verbič,2.97656731846323,Mykhailo_Mudryk,Mykhailo Mudryk,2.9877478850527908
+George_Alexandru_Puşcaş,George Alexandru Puşcaş,Mateo_Retegui,Mateo Retegui,2.765446020930447,Rey_Manaj,Rey Manaj,3.272620936719216,Dušan_Vlahović,Dušan Vlahović,3.4108141890563086
+Mijat_Gaćinović,Mijat Gaćinović,Bendegúz_Bolla,Bendegúz Bolla,2.0428397886551495,Filip_Mladenović,Filip Mladenović,2.0490106122186273,Ianis_Hagi,Ianis Hagi,2.0796972678597516
+Marin_Pongracic,Marin Pongracic,Arlind_Afrim_Ajeti,Arlind Afrim Ajeti,0.9823607763387708,Merih_Demiral,Merih Demiral,0.9859095781154629,Ezri_Konsa_Ngoyo,Ezri Konsa Ngoyo,1.0817359538152855
+Gernot_Trauner,Gernot Trauner,Daniel_Vivian_Moreno,Daniel Vivian Moreno,1.0457042400076175,José_Ignacio_Fernández_Iglesias,José Ignacio Fernández Iglesias,1.2463575854128013,Ezri_Konsa_Ngoyo,Ezri Konsa Ngoyo,1.382969398325016
+Romano_Schmid,Romano Schmid,Ivan_Schranz,Ivan Schranz,0.8592446649032544,Jesús_Navas_González,Jesús Navas González,1.0557105423349318,Federico_Dimarco,Federico Dimarco,1.1698560642208895
+Mattia_Zaccagni,Mattia Zaccagni,Ondřej_Lingr,Ondřej Lingr,1.0757066280892895,Dodi_Lukebakio,Dodi Lukebakio,1.1463504544277974,Václav_Černý,Václav Černý,1.2694017033579248
+Jannik_Vestergaard,Jannik Vestergaard,Milan_Škriniar,Milan Škriniar,0.7921105758291981,Samet_Akaydin,Samet Akaydin,0.8249039378253449,Milos_Veljkovic,Milos Veljkovic,0.9851949789195349
+Andriy_Yarmolenko,Andriy Yarmolenko,Scott_McTominay,Scott McTominay,0.8805029138310855,Fabian_Rieder,Fabian Rieder,0.8845665447488186,Andreas_Skov_Olsen,Andreas Skov Olsen,1.0329935226987284
+Karol_Świderski,Karol Świderski,Lukáš_Haraslín,Lukáš Haraslín,1.6714519204888776,Andraž_Šporar,Andraž Šporar,1.9112767835683033,Artem_Dovbyk,Artem Dovbyk,1.9639789561747771
+Wout_Faes,Wout Faes,Manuel_Obafemi_Akanji,Manuel Obafemi Akanji,0.7545769507244943,Virgil_van_Dijk,Virgil van Dijk,1.0199987316844972,Milan_Škriniar,Milan Škriniar,1.0792996434987614
+Philipp_Lienhart,Philipp Lienhart,João_Maria_Lobo_Alves_Palhinha_Gonçalves,João Maria Lobo Alves Palhinha Gonçalves,1.1190776257249868,Kevin_Danso,Kevin Danso,1.1869996363242685,Ylber_Ramadani,Ylber Ramadani,1.2452142659603713
+Orel_Mangala,Orel Mangala,João_Neves,João Neves,1.1536266086506606,Kacper_Urbanski,Kacper Urbanski,1.2982244390884405,Luka_Sučić,Luka Sučić,1.30870395972021
+Kai_Havertz,Kai Havertz,Kenan_Yildiz,Kenan Yildiz,0.8215899374345722,Nélson_Cabral_Semedo,Nélson Cabral Semedo,0.8825527410074587,Leroy_Sané,Leroy Sané,0.9744378500016954
+Ondrej_Duda,Ondrej Duda,Nedim_Bajrami,Nedim Bajrami,1.0146775931138152,Oleksandr_Zinchenko,Oleksandr Zinchenko,1.3178394723967748,Billy_Gilmour,Billy Gilmour,1.3283493608260437
+Eberechi_Eze,Eberechi Eze,Matúš_Bero,Matúš Bero,1.098260377931687,Scott_McTominay,Scott McTominay,1.1632421812335394,Patrick_Wimmer,Patrick Wimmer,1.1726927045151567
+Salih_Özcan,Salih Özcan,Anzor_Mekvabishvili,Anzor Mekvabishvili,0.7479618833355769,Conor_Gallagher,Conor Gallagher,1.0112528494645432,Billy_Gilmour,Billy Gilmour,1.0354631758304544
+Robert_Andrich,Robert Andrich,Stanislav_Lobotka,Stanislav Lobotka,0.7414695453548416,Pierre_Emile_Højbjerg,Pierre-Emile Højbjerg,0.7551286088164403,Nicolas_Seiwald,Nicolas Seiwald,0.8714142525328664
+Che_Adams,Che Adams,László_Bénes,László Bénes,1.128426138175956,Jesús_Navas_González,Jesús Navas González,1.275757272299097,Lorenzo_Pellegrini,Lorenzo Pellegrini,1.3056599696755327
+Kenneth_McLean,Kenneth McLean,Youssouf_Fofana,Youssouf Fofana,1.3139461387243985,Nedim_Bajrami,Nedim Bajrami,1.5011848331739448,Orkun_Kökçü,Orkun Kökçü,1.561501267328566
+Grant_Campbell_Hanley,Grant Campbell Hanley,Scott_McKenna,Scott McKenna,0.7493776273640755,Solomon_Kverkvelia,Solomon Kverkvelia,0.979288987106466,Maximilian_Wöber,Maximilian Wöber,1.0883744805733426
+Jarrod_Bowen,Jarrod Bowen,Yussuf_Yurary_Poulsen,Yussuf Yurary Poulsen,1.2333193820902997,Denis_Mihai_Drăguş,Denis Mihai Drăguş,1.3080010519991847,Ianis_Hagi,Ianis Hagi,1.379674363300033
+Peter_Pekarík,Peter Pekarík,Joakim_Mæhle,Joakim Mæhle,0.7184460395161663,Josip_Stanišić,Josip Stanišić,1.0277393667355461,Federico_Dimarco,Federico Dimarco,1.1297027653471192
+Patrick_Pentz,Patrick Pentz,Bart_Verbruggen,Bart Verbruggen,0.963231686221183,David_Raya_Martin,David Raya Martin,1.161893820048281,Unai_Simón_Mendibil,Unai Simón Mendibil,1.2872352987276752
+Rúben_Diogo_Da_Silva_Neves,Rúben Diogo Da Silva Neves,Florian_Grillitsch,Florian Grillitsch,0.9192037519599008,Răzvan_Gabriel_Marin,Răzvan Gabriel Marin,0.9438971217320034,Sergej_Milinković_Savić,Sergej Milinković-Savić,1.087545151664195
+Diogo_José_Teixeira_da_Silva,Diogo José Teixeira da Silva,Romelu_Lukaku_Menama,Romelu Lukaku Menama,1.06807144295861,Dennis_Man,Dennis Man,1.2442074170815067,Randal_Kolo_Muani,Randal Kolo Muani,1.3028750791560033
+John_McGinn,John McGinn,Gianluca_Scamacca,Gianluca Scamacca,1.0243234462178958,Yussuf_Yurary_Poulsen,Yussuf Yurary Poulsen,1.1007483699358618,Álvaro_Borja_Morata_Martín,Álvaro Borja Morata Martín,1.4603371528880098
+Scott_McKenna,Scott McKenna,Solomon_Kverkvelia,Solomon Kverkvelia,0.6097939187435972,Grant_Campbell_Hanley,Grant Campbell Hanley,0.7493776273640755,Ádám_Nagy,Ádám Nagy,0.9573069981544141
+Stuart_Armstrong,Stuart Armstrong,Ivan_Perišić,Ivan Perišić,1.1927655647828426,Matěj_Jurásek,Matěj Jurásek,1.5413467499425217,David_Jurásek,David Jurásek,1.6352320260501625
+İlkay_Gündoğan,İlkay Gündoğan,Kobbie_Mainoo,Kobbie Mainoo,0.9645598677268822,Florian_Wirtz,Florian Wirtz,1.0754927709188395,Konrad_Laimer,Konrad Laimer,1.1834325666128562
+Alejandro_Grimaldo_García,Alejandro Grimaldo García,Khvicha_Kvaratskhelia,Khvicha Kvaratskhelia,0.8901474292482774,Mikel_Oyarzabal_Ugarte,Mikel Oyarzabal Ugarte,1.144297745958567,Barış_Alper_Yılmaz,Barış Alper Yılmaz,1.2191706200026962
+Mehmet_Zeki_Çelik,Mehmet Zeki Çelik,Christoph_Baumgartner,Christoph Baumgartner,1.2606734040667484,David_Raum,David Raum,1.4594573590257667,Ivan_Schranz,Ivan Schranz,1.481056333696591
+Aurélien_Djani_Tchouaméni,Aurélien Djani Tchouaméni,Antonio_Rüdiger,Antonio Rüdiger,0.9403629544131312,Granit_Xhaka,Granit Xhaka,0.9535731428662886,Nuno_Mendes,Nuno Mendes,1.0428822793736559
+Callum_McGregor,Callum McGregor,Saša_Lukić,Saša Lukić,1.140288544005795,Ylber_Ramadani,Ylber Ramadani,1.492607981430271,Orel_Mangala,Orel Mangala,1.5110807529269927
+Kieran_Tierney,Kieran Tierney,Attila_Fiola,Attila Fiola,1.0879513769308384,David_Doudera,David Doudera,1.293508624456596,Márton_Dárdai,Márton Dárdai,1.49365306358751
+Mert_Müldür,Mert Müldür,Mikel_Merino_Zazón,Mikel Merino Zazón,1.190577662230551,Timothy_Castagne,Timothy Castagne,1.2473435517146656,Josip_Stanišić,Josip Stanišić,1.3160438219820265
+Nicolae_Claudiu_Stanciu,Nicolae Claudiu Stanciu,Dominik_Szoboszlai,Dominik Szoboszlai,0.9523684680772885,Przemysław_Frankowski,Przemysław Frankowski,1.0405096529039035,Juraj_Kucka,Juraj Kucka,1.1507120587402513
+Juraj_Kucka,Juraj Kucka,Orkun_Kökçü,Orkun Kökçü,0.5865570275138234,Joakim_Mæhle,Joakim Mæhle,0.7921049570925582,Alexander_Hartmann_Bah,Alexander Hartmann Bah,0.8296637736190334
+Harry_Kane,Harry Kane,Dominik_Szoboszlai,Dominik Szoboszlai,1.170311092823352,Nicolae_Claudiu_Stanciu,Nicolae Claudiu Stanciu,1.2246151003121433,Patrick_Wimmer,Patrick Wimmer,1.471092801528401
+Gianluca_Scamacca,Gianluca Scamacca,John_McGinn,John McGinn,1.0243234462178958,Andreas_Skov_Olsen,Andreas Skov Olsen,1.0728715156738031,László_Bénes,László Bénes,1.3600195519611715
+Taras_Stepanenko,Taras Stepanenko,Billy_Gilmour,Billy Gilmour,0.9893432056158048,Nedim_Bajrami,Nedim Bajrami,1.0309413461823596,Conor_Gallagher,Conor Gallagher,1.3106077157163858
+Jack_Hendry,Jack Hendry,Andrei_Burcă_Andonie,Andrei Burcă Andonie,0.9453842323040244,Vanja_Drkušić,Vanja Drkušić,0.9952176430515943,Scott_McKenna,Scott McKenna,1.0065570967703394
+Attila_Fiola,Attila Fiola,Kieran_Tierney,Kieran Tierney,1.0879513769308384,Ryan_Porteous,Ryan Porteous,1.157308247998725,Jack_Hendry,Jack Hendry,1.2713753441237383
+Otar_Kiteishvili,Otar Kiteishvili,Ádám_Nagy,Ádám Nagy,1.1388650671766316,Scott_McKenna,Scott McKenna,1.2173097377682172,Maximilian_Wöber,Maximilian Wöber,1.2631271805374527
+László_Bénes,László Bénes,Victor_Bernth_Kristansen,Victor Bernth Kristansen,0.6540067237980817,Luka_Jović,Luka Jović,0.8662294123718471,Andreas_Skov_Olsen,Andreas Skov Olsen,1.0068795735534894
+Florian_Grillitsch,Florian Grillitsch,Mykola_Shaparenko,Mykola Shaparenko,0.7413014175563853,Rúben_Diogo_Da_Silva_Neves,Rúben Diogo Da Silva Neves,0.9192037519599008,João_Maria_Lobo_Alves_Palhinha_Gonçalves,João Maria Lobo Alves Palhinha Gonçalves,0.9897753344808068
+Jon_Gorenc_Stankovič,Jon Gorenc Stankovič,Leonidas_Stergiou,Leonidas Stergiou,2.093800653676565,Petr_Ševčík,Petr Ševčík,2.600008652513011,Elseid_Hysaj,Elseid Hysaj,2.703288660611659
+Vincent_Sierro,Vincent Sierro,Kwadwo_Duah,Kwadwo Duah,1.1541352389579504,Rey_Manaj,Rey Manaj,1.3932325815789712,Mateo_Retegui,Mateo Retegui,1.556489868977395
+Łukasz_Skorupski,Łukasz Skorupski,Dominik_Livaković,Dominik Livaković,1.3302099069681392,Patrick_Pentz,Patrick Pentz,1.4198219262498275,David_Raya_Martin,David Raya Martin,1.4372581514709386
+Giovanni_Di_Lorenzo,Giovanni Di Lorenzo,Pierre_Emile_Højbjerg,Pierre-Emile Højbjerg,0.9741041685322861,Daniel_Carvajal_Ramos,Daniel Carvajal Ramos,1.0360466873626262,Jerdy_Schouten,Jerdy Schouten,1.0947210521477355
+Mario_Pašalić,Mario Pašalić,Nélson_Cabral_Semedo,Nélson Cabral Semedo,0.8034741879929879,Marcus_Thuram,Marcus Thuram,0.9552872312819904,Breel_Donald_Embolo,Breel-Donald Embolo,1.0357262450772227
+Unai_Simón_Mendibil,Unai Simón Mendibil,Jordan_Pickford,Jordan Pickford,0.9766808231678434,Bart_Verbruggen,Bart Verbruggen,1.2794163365893303,Patrick_Pentz,Patrick Pentz,1.2872352987276765
+Kevin_Danso,Kevin Danso,Ladislav_Krejčí,Ladislav Krejčí,0.8366907450264379,Giorgi_Kochorashvili,Giorgi Kochorashvili,0.9188418703431186,Illia_Zabarnyi,Illia Zabarnyi,0.9303531833394725
+Stefan_Posch,Stefan Posch,Anthony_Ralston,Anthony Ralston,1.3327735467041963,Otar_Kakabadze,Otar Kakabadze,1.3343121106334064,Przemysław_Frankowski,Przemysław Frankowski,1.3559673052739412
+Youssouf_Fofana,Youssouf Fofana,Nicolò_Fagioli,Nicolò Fagioli,0.9134659879937401,Nedim_Bajrami,Nedim Bajrami,0.9657074728375568,Billy_Gilmour,Billy Gilmour,1.257457049259522
+David_Raum,David Raum,Andrija_Živković,Andrija Živković,0.8977630254511044,Ivan_Schranz,Ivan Schranz,0.9319738604335499,Juraj_Kucka,Juraj Kucka,0.974930891301195
+João_Félix_Sequeira,João Félix Sequeira,Matheus_Luiz_Nunes,Matheus Luiz Nunes,1.3195984479753993,Dodi_Lukebakio,Dodi Lukebakio,1.3320631350377523,Mattia_Zaccagni,Mattia Zaccagni,1.3984492704166867
+João_Maria_Lobo_Alves_Palhinha_Gonçalves,João Maria Lobo Alves Palhinha Gonçalves,Marcelo_Brozović,Marcelo Brozović,0.7171667024829174,Mykola_Shaparenko,Mykola Shaparenko,0.7531826286817761,Joško_Gvardiol,Joško Gvardiol,0.8250464311240239
+Federico_Dimarco,Federico Dimarco,Philipp_Mwene,Philipp Mwene,0.7090923125078464,Ivan_Schranz,Ivan Schranz,0.756085132127413,Andrija_Živković,Andrija Živković,0.760221511953817
+Kaan_Ayhan,Kaan Ayhan,Oleksandr_Zinchenko,Oleksandr Zinchenko,0.561715415619788,Georgiy_Sudakov,Georgiy Sudakov,1.0892543702243127,András_Schäfer,András Schäfer,1.1118754896186074
+Dodi_Lukebakio,Dodi Lukebakio,Matheus_Luiz_Nunes,Matheus Luiz Nunes,1.0333645697424805,Mattia_Zaccagni,Mattia Zaccagni,1.1463504544277974,Pedro_Lomba_Neto,Pedro Lomba Neto,1.147546620455814
+Maximilian_Mittelstädt,Maximilian Mittelstädt,Arda_Güler,Arda Güler,0.7932825948524921,Denzel_Dumfries,Denzel Dumfries,0.859225962014103,Andrija_Živković,Andrija Živković,0.9517500701789646
+Krzysztof_Piątek,Krzysztof Piątek,Róbert_Boženík,Róbert Boženík,1.1985067991561127,Dušan_Vlahović,Dušan Vlahović,1.7443487601467096,Viktor_Tsygankov,Viktor Tsygankov,2.0858615419640616
+Ryan_Christie,Ryan Christie,Matúš_Bero,Matúš Bero,0.9146847176918091,Mario_Pašalić,Mario Pašalić,1.271489517680335,Sebastian_Szymański,Sebastian Szymański,1.2719045971689045
+Okay_Yokuşlu,Okay Yokuşlu,Gianluca_Mancini,Gianluca Mancini,1.1960380104121238,Ylber_Ramadani,Ylber Ramadani,1.2919161361018938,Conor_Gallagher,Conor Gallagher,1.4573502501661715
+Barnabás_Varga,Barnabás Varga,Benjamin_Šeško,Benjamin Šeško,2.1731906437032436,Leonidas_Stergiou,Leonidas Stergiou,2.3240144408819488,Vincent_Sierro,Vincent Sierro,2.3572943407716647
+Philipp_Mwene,Philipp Mwene,Federico_Dimarco,Federico Dimarco,0.7090923125078464,Andrija_Živković,Andrija Živković,1.013818555437086,Josip_Juranović,Josip Juranović,1.0726686915789165
+Danilo_Luís_Hélio_Pereira,Danilo Luís Hélio Pereira,Nemanja_Gudelj,Nemanja Gudelj,1.376262739864825,Philipp_Lienhart,Philipp Lienhart,1.4168347907891556,Okay_Yokuşlu,Okay Yokuşlu,1.4889629990487674
+Jerdy_Schouten,Jerdy Schouten,Nicolò_Barella,Nicolò Barella,0.76601946551762,Tijjani_Reijnders,Tijjani Reijnders,0.8275775242939754,Pierre_Emile_Højbjerg,Pierre-Emile Højbjerg,0.8391062526415048
+Matúš_Bero,Matúš Bero,Ryan_Christie,Ryan Christie,0.9146847176918091,Andreas_Skov_Olsen,Andreas Skov Olsen,1.0464917222671848,Eberechi_Eze,Eberechi Eze,1.098260377931687
+Donyell_Malen,Donyell Malen,Barış_Alper_Yılmaz,Barış Alper Yılmaz,0.8144554351264807,Bruno_Petković,Bruno Petković,1.0001911684177385,Khvicha_Kvaratskhelia,Khvicha Kvaratskhelia,1.0255472480503758
+Predrag_Rajković,Predrag Rajković,Martin_Dúbravka,Martin Dúbravka,0.9592521491865761,Dominik_Livaković,Dominik Livaković,1.1816306898786657,Wojciech_Szczęsny,Wojciech Szczęsny,1.2145531593087315
+Bartosz_Slisz,Bartosz Slisz,Ádám_Nagy,Ádám Nagy,1.1600944126439174,Iván_Balliu_Campeny,Iván Balliu Campeny,1.2564245037828055,Jakub_Moder,Jakub Moder,1.2618541873690732
+Timi_Elšnik,Timi Elšnik,Andrew_Robertson,Andrew Robertson,1.0882738621032575,Trent_Alexander_Arnold,Trent Alexander-Arnold,1.2221124342249599,Tomáš_Souček,Tomáš Souček,1.2604922699256076
+Solomon_Kverkvelia,Solomon Kverkvelia,Scott_McKenna,Scott McKenna,0.6097939187435972,Grant_Campbell_Hanley,Grant Campbell Hanley,0.979288987106466,Lutsharel_Geertruida,Lutsharel Geertruida,1.1118657848570745
+Michel_Aebischer,Michel Aebischer,Ferdi_Erenay_Kadıoğlu,Ferdi Erenay Kadıoğlu,0.8486227471604689,Kieran_Trippier,Kieran Trippier,1.2090163270837238,Marc_Cucurella_Saseta,Marc Cucurella Saseta,1.2176007763977426
+José_Diogo_Dalot_Teixeira,José Diogo Dalot Teixeira,Steven_Zuber,Steven Zuber,1.1590085186434143,Emre_Can,Emre Can,1.3982648736513277,Konrad_Laimer,Konrad Laimer,1.4201343277760685
+Jaka_Bijol,Jaka Bijol,Andrei_Burcă_Andonie,Andrei Burcă Andonie,0.7178487926227799,Vanja_Drkušić,Vanja Drkušić,0.805626504134057,Radu_Drăgușin,Radu Drăgușin,0.9281834546614336
+Denis_Vavro,Denis Vavro,Illia_Zabarnyi,Illia Zabarnyi,1.1128826720328606,Joachim_Andersen,Joachim Andersen,1.4256838739576887,Jaka_Bijol,Jaka Bijol,1.430589041647474
+Răzvan_Gabriel_Marin,Răzvan Gabriel Marin,Joey_Veerman,Joey Veerman,0.8839375742824213,Rúben_Diogo_Da_Silva_Neves,Rúben Diogo Da Silva Neves,0.9438971217320034,Micky_van_de_Ven,Micky van de Ven,1.016497649482585
+Tomáš_Holeš,Tomáš Holeš,Attila_Szalai,Attila Szalai,1.089911540214013,Marius_Mihai_Marin,Marius Mihai Marin,1.2802781524772904,Timi_Elšnik,Timi Elšnik,1.3402352022576232
+Nemanja_Gudelj,Nemanja Gudelj,Ezri_Konsa_Ngoyo,Ezri Konsa Ngoyo,0.5649303990914611,Gianluca_Mancini,Gianluca Mancini,0.901649239766819,Ylber_Ramadani,Ylber Ramadani,1.2828484814745236
+László_Kleinheisler,László Kleinheisler,Zuriko_Davitashvili,Zuriko Davitashvili,1.870894011823786,Callum_McGregor,Callum McGregor,1.8803140015447029,Taras_Stepanenko,Taras Stepanenko,1.97248192317745
+Viktor_Tsygankov,Viktor Tsygankov,Andrea_Cambiaso,Andrea Cambiaso,1.6889631439372375,Stephan_El_Shaarawy,Stephan El Shaarawy,1.8560767294459586,Kenan_Yildiz,Kenan Yildiz,1.8880579895416658
+Benjamin_Verbič,Benjamin Verbič,Mojmír_Chytil,Mojmír Chytil,2.4137534745138125,Ante_Budimir,Ante Budimir,2.97656731846323,Muhammed_Kerem_Aktürkoğlu,Muhammed Kerem Aktürkoğlu,3.0600029709885765
+Petar_Stojanović,Petar Stojanović,Alexander_Prass,Alexander Prass,0.8899622296259505,Przemysław_Frankowski,Przemysław Frankowski,0.9060672073286705,Nicușor_Silviu_Bancu,Nicușor Silviu Bancu,1.0641799616904586
+Dominik_Livaković,Dominik Livaković,Kasper_Schmeichel,Kasper Schmeichel,1.1230616537132205,Martin_Dúbravka,Martin Dúbravka,1.1422715597757405,Predrag_Rajković,Predrag Rajković,1.1816306898786657
+Daniel_Olmo_Carvajal,Daniel Olmo Carvajal,Xavi_Simons,Xavi Simons,0.8070956668142643,Arda_Güler,Arda Güler,1.0444780062673413,Antoine_Griezmann,Antoine Griezmann,1.213872844375869
+Joakim_Mæhle,Joakim Mæhle,Peter_Pekarík,Peter Pekarík,0.7184460395161663,Andrija_Živković,Andrija Živković,0.7693057600992829,Juraj_Kucka,Juraj Kucka,0.7921049570925582
+Ruslan_Malinovskiy,Ruslan Malinovskiy,Trent_Alexander_Arnold,Trent Alexander-Arnold,1.4410939652219221,Luke_Shaw,Luke Shaw,1.7097051589872188,Sergej_Milinković_Savić,Sergej Milinković-Savić,1.776331964149758
+Leandro_Trossard,Leandro Trossard,Pedro_Lomba_Neto,Pedro Lomba Neto,0.4059461105754768,Mikel_Oyarzabal_Ugarte,Mikel Oyarzabal Ugarte,0.9762278837435739,Dan_Ndoye,Dan Ndoye,1.005315035368601
+Vladimír_Coufal,Vladimír Coufal,Bendegúz_Bolla,Bendegúz Bolla,1.494927582216161,Andrew_Robertson,Andrew Robertson,1.6656715678297425,Erik_Janža,Erik Janža,1.7335037736412884
+Dávid_Hancko,Dávid Hancko,Otar_Kakabadze,Otar Kakabadze,0.9963559059488986,Nicușor_Silviu_Bancu,Nicușor Silviu Bancu,1.1373480606825417,Andrei_Florin_Ratiu,Andrei Florin Ratiu,1.27080401082499
+Andreas_Skov_Olsen,Andreas Skov Olsen,Victor_Bernth_Kristansen,Victor Bernth Kristansen,0.8564468851200505,Randal_Kolo_Muani,Randal Kolo Muani,0.887454150655353,László_Bénes,László Bénes,1.0068795735534894
+William_Saliba,William Saliba,Manuel_Obafemi_Akanji,Manuel Obafemi Akanji,0.9825627053777429,Kléper_Laveran_Lima_Ferreira,Kléper Laveran Lima Ferreira,0.988097619114673,Marc_Guehi,Marc Guehi,1.0705150024353312
+Marc_Cucurella_Saseta,Marc Cucurella Saseta,Theo_Bernard_François_Hernández,Theo Bernard François Hernández,0.5222942075995586,Kieran_Trippier,Kieran Trippier,0.6116395953969753,NGolo_Kanté,N'Golo Kanté,0.9649251882592238
+Dušan_Vlahović,Dušan Vlahović,Krzysztof_Piątek,Krzysztof Piątek,1.7443487601467096,Róbert_Boženík,Róbert Boženík,1.8206193046974968,Martin_Ádám,Martin Ádám,1.9269143906879926
+Rafael_Alexandre_Conceição_Leão,Rafael Alexandre Conceição Leão,Khvicha_Kvaratskhelia,Khvicha Kvaratskhelia,1.020359752810576,Donyell_Malen,Donyell Malen,1.087446814425443,Barış_Alper_Yılmaz,Barış Alper Yılmaz,1.1114797333760853
+Mykola_Matvienko,Mykola Matvienko,Milan_Škriniar,Milan Škriniar,1.0742376418250459,Abdülkerim_Bardakcı,Abdülkerim Bardakcı,1.167745157535646,Illia_Zabarnyi,Illia Zabarnyi,1.237311569408781
+Yunus_Akgün,Yunus Akgün,Adam_Buksa,Adam Buksa,1.3063200926639358,Bruno_Petković,Bruno Petković,1.6642856609707806,Khvicha_Kvaratskhelia,Khvicha Kvaratskhelia,1.7224779622683042
+Ryan_Porteous,Ryan Porteous,Attila_Fiola,Attila Fiola,1.157308247998725,Waldemar_Anton,Waldemar Anton,1.39454962062083,Andrei_Burcă_Andonie,Andrei Burcă Andonie,1.4226637569101062
+Roland_Sallai,Roland Sallai,Georges_Mikautadze,Georges Mikautadze,0.816186334347465,David_Raum,David Raum,1.3365663531010914,Jesús_Navas_González,Jesús Navas González,1.3457652430924196
+Kléper_Laveran_Lima_Ferreira,Kléper Laveran Lima Ferreira,Marc_Guehi,Marc Guehi,0.7143617378653939,William_Saliba,William Saliba,0.988097619114673,Rúben_Santos_Gato_Alves_Dias,Rúben Santos Gato Alves Dias,1.0713801677125023
+Norbert_Gyömbér,Norbert Gyömbér,Daniel_Vivian_Moreno,Daniel Vivian Moreno,1.6242881003295948,António_João_Pereira_Albuquerque_Tavares_Silva,António João Pereira Albuquerque Tavares Silva,1.743519073600658,Eduardo_Camavinga,Eduardo Camavinga,1.8469471662234582
+Cody_Mathès_Gakpo,Cody Mathès Gakpo,Ousmane_Dembélé,Ousmane Dembélé,1.2292510795832459,Lukáš_Haraslín,Lukáš Haraslín,1.3510154532657217,Ivan_Perišić,Ivan Perišić,1.7008152479399696
+Vitalii_Mykolenko,Vitalii Mykolenko,Giacomo_Raspadori,Giacomo Raspadori,1.5517835046710986,Tomáš_Suslov,Tomáš Suslov,1.6608594282993976,Mykhailo_Mudryk,Mykhailo Mudryk,1.7881284105509156
+Jakub_Piotrowski,Jakub Piotrowski,Taulant_Sulejmanov,Taulant Sulejmanov,1.4220202549502599,Florinel_Teodor_Coman,Florinel Teodor Coman,1.4780542375309829,Mikkel_Damsgaard,Mikkel Damsgaard,1.5092893966125307
+Dominik_Szoboszlai,Dominik Szoboszlai,Nicolae_Claudiu_Stanciu,Nicolae Claudiu Stanciu,0.9523684680772885,Harry_Kane,Harry Kane,1.170311092823352,Andrija_Živković,Andrija Živković,1.1955161515894615
+Jonas_Older_Wind,Jonas Older Wind,Rasmus_Winther_Højlund,Rasmus Winther Højlund,1.1595972811273596,Roman_Yaremchuk,Roman Yaremchuk,1.451765447348646,Cristiano_Ronaldo_dos_Santos_Aveiro,Cristiano Ronaldo dos Santos Aveiro,1.4821578725426052
+Mykola_Shaparenko,Mykola Shaparenko,Martín_Zubimendi_Ibáñez,Martín Zubimendi Ibáñez,0.7326298670646617,Marcelo_Brozović,Marcelo Brozović,0.7371772626906278,Florian_Grillitsch,Florian Grillitsch,0.7413014175563853
+Andriy_Lunin,Andriy Lunin,David_Raya_Martin,David Raya Martin,2.5720524526763953,Manuel_Neuer,Manuel Neuer,2.9190327739923765,Gianluigi_Donnarumma,Gianluigi Donnarumma,2.9308102898300668
+Tijjani_Reijnders,Tijjani Reijnders,Nicolò_Barella,Nicolò Barella,0.7261171767538471,Jerdy_Schouten,Jerdy Schouten,0.8275775242939754,NGolo_Kanté,N'Golo Kanté,0.9375035494243489
+Joey_Veerman,Joey Veerman,Răzvan_Gabriel_Marin,Răzvan Gabriel Marin,0.8839375742824213,Kristjan_Asllani,Kristjan Asllani,0.9534875552374138,Georgiy_Sudakov,Georgiy Sudakov,0.9955475494406202
+Bukayo_Saka,Bukayo Saka,Bernardo_Mota_Veiga_de_Carvalho_e_Silva,Bernardo Mota Veiga de Carvalho e Silva,1.2995712046964727,Arda_Güler,Arda Güler,1.4978826451070681,Antoine_Griezmann,Antoine Griezmann,1.601595440308126
+Randal_Kolo_Muani,Randal Kolo Muani,Andreas_Skov_Olsen,Andreas Skov Olsen,0.887454150655353,Andriy_Yarmolenko,Andriy Yarmolenko,1.1296240516735723,Victor_Bernth_Kristansen,Victor Bernth Kristansen,1.1497960300460575
+Robin_Aime_Robert_Le_Normand,Robin Aime Robert Le Normand,Dayotchanculle_Upamecano,Dayotchanculle Upamecano,0.5526039455447995,Alessandro_Bastoni,Alessandro Bastoni,0.5878036832300445,Manuel_Obafemi_Akanji,Manuel Obafemi Akanji,0.7649414275671649
+Orkun_Kökçü,Orkun Kökçü,Juraj_Kucka,Juraj Kucka,0.5865570275138234,Álvaro_Borja_Morata_Martín,Álvaro Borja Morata Martín,0.8726440174409935,Alexander_Hartmann_Bah,Alexander Hartmann Bah,0.9019565577005967
+Heorhii_Tsitaishvili,Heorhii Tsitaishvili,Ianis_Hagi,Ianis Hagi,1.1198901495042144,Luka_Jović,Luka Jović,1.163372136142881,Romano_Schmid,Romano Schmid,1.2288422365288694
+Anthony_Ralston,Anthony Ralston,Bendegúz_Bolla,Bendegúz Bolla,1.1400535154890727,Nicola_Zalewski,Nicola Zalewski,1.1536712488546552,Przemysław_Frankowski,Przemysław Frankowski,1.163030689496659
+Lutsharel_Geertruida,Lutsharel Geertruida,Matteo_Darmian,Matteo Darmian,0.653561783623049,András_Schäfer,András Schäfer,0.9044344050128947,Mykola_Shaparenko,Mykola Shaparenko,0.9820544835397174
+Angus_Gunn,Angus Gunn,Jindřich_Staněk,Jindřich Staněk,1.2789325104775349,Florin_Constantin_Niţă,Florin Constantin Niţă,1.3916383838654236,Giorgi_Mamardashvili,Giorgi Mamardashvili,1.5637252858825712
+Pedro_Lomba_Neto,Pedro Lomba Neto,Leandro_Trossard,Leandro Trossard,0.4059461105754768,Dan_Ndoye,Dan Ndoye,0.8201763754840036,Cristiano_Ronaldo_dos_Santos_Aveiro,Cristiano Ronaldo dos Santos Aveiro,0.9229141223905272
+Petr_Ševčík,Petr Ševčík,Mohamed_Zeki_Amdouni,Mohamed Zeki Amdouni,1.7823196796961438,António_João_Pereira_Albuquerque_Tavares_Silva,António João Pereira Albuquerque Tavares Silva,1.8398108080202433,Timi_Elšnik,Timi Elšnik,1.9810421066775792
+Merih_Demiral,Merih Demiral,Arlind_Afrim_Ajeti,Arlind Afrim Ajeti,0.7591440280126548,Marin_Pongracic,Marin Pongracic,0.9859095781154629,Volodymyr_Brazhko,Volodymyr Brazhko,1.0030873993930025
+Chris_Führich,Chris Führich,Adam_Hložek,Adam Hložek,0.8680044987441893,José_Diogo_Dalot_Teixeira,José Diogo Dalot Teixeira,1.4662500295749932,Emre_Can,Emre Can,1.508277186345293
+Giorgi_Chakvetadze,Giorgi Chakvetadze,Josip_Stanišić,Josip Stanišić,0.8981558395674567,Orkun_Kökçü,Orkun Kökçü,1.015418117139566,Nedim_Bajrami,Nedim Bajrami,1.0710336632732018
+Roman_Yaremchuk,Roman Yaremchuk,Rasmus_Winther_Højlund,Rasmus Winther Højlund,1.018068333538559,Cristiano_Ronaldo_dos_Santos_Aveiro,Cristiano Ronaldo dos Santos Aveiro,1.0482302967866575,Pedro_Lomba_Neto,Pedro Lomba Neto,1.2132338379029264
+Jeremy_Doku,Jeremy Doku,Barış_Alper_Yılmaz,Barış Alper Yılmaz,0.9729768808047867,Ruben_Vargas,Ruben Vargas,1.0627026300943458,Leandro_Trossard,Leandro Trossard,1.1317470373339704
+Rey_Manaj,Rey Manaj,Benjamin_Šeško,Benjamin Šeško,1.2725253249369854,Mateo_Retegui,Mateo Retegui,1.331015566256268,Vincent_Sierro,Vincent Sierro,1.3932325815789712
+Žan_Celar,Žan Celar,José_Luis_Sanmartín_Mato,José Luis Sanmartín Mato,1.4200317823011326,Aleksandar_Mitrović,Aleksandar Mitrović,1.5390615159509125,Yukhym_Konoplya,Yukhym Konoplya,1.763915478093532
+Nico_Schlotterbeck,Nico Schlotterbeck,Robin_Hranáč,Robin Hranáč,1.227624684076426,İsmail_Yüksek,İsmail Yüksek,1.2993663408131235,Daniel_Vivian_Moreno,Daniel Vivian Moreno,1.4144680931317382
+Ylber_Ramadani,Ylber Ramadani,Gianluca_Mancini,Gianluca Mancini,0.8814789214672387,Anzor_Mekvabishvili,Anzor Mekvabishvili,0.9375825239790636,Bryan_Cristante,Bryan Cristante,1.0746255079642633
+Mikkel_Damsgaard,Mikkel Damsgaard,Yukhym_Konoplya,Yukhym Konoplya,1.004917826484781,Taulant_Sulejmanov,Taulant Sulejmanov,1.4700078995250097,Jakub_Piotrowski,Jakub Piotrowski,1.5092893966125307
+Alexander_Hartmann_Bah,Alexander Hartmann Bah,Adam_Gnezda_Čerin,Adam Gnezda Čerin,0.663106056794287,Juraj_Kucka,Juraj Kucka,0.8296637736190334,Joakim_Mæhle,Joakim Mæhle,0.8537087901601527
+Eduardo_Camavinga,Eduardo Camavinga,Rúben_Diogo_Da_Silva_Neves,Rúben Diogo Da Silva Neves,1.190954769314776,Youri_Tielemans,Youri Tielemans,1.3862023950987983,Martín_Zubimendi_Ibáñez,Martín Zubimendi Ibáñez,1.6094650901352643
+Andrei_Florin_Ratiu,Andrei Florin Ratiu,Nicușor_Silviu_Bancu,Nicușor Silviu Bancu,1.2385046055984947,Otar_Kakabadze,Otar Kakabadze,1.2659228867777055,Dávid_Hancko,Dávid Hancko,1.27080401082499
+Martín_Zubimendi_Ibáñez,Martín Zubimendi Ibáñez,Mykola_Shaparenko,Mykola Shaparenko,0.7326298670646617,Youri_Tielemans,Youri Tielemans,0.9804994313899665,Yannick_Ferreira_Carrasco,Yannick Ferreira Carrasco,0.9937278929173846
+Christoph_Baumgartner,Christoph Baumgartner,Dušan_Tadić,Dušan Tadić,0.9865068378132286,Fabian_Rieder,Fabian Rieder,0.9909907471343636,Memphis_Depay,Memphis Depay,1.0826345962397952
+Otar_Kakabadze,Otar Kakabadze,Dávid_Hancko,Dávid Hancko,0.9963559059488983,Žan_Karničnik,Žan Karničnik,1.0992091322379016,Przemysław_Frankowski,Przemysław Frankowski,1.1512532980520163
+Giacomo_Raspadori,Giacomo Raspadori,Dušan_Tadić,Dušan Tadić,1.3263348193869877,Josip_Juranović,Josip Juranović,1.3334328415090566,Khvicha_Kvaratskhelia,Khvicha Kvaratskhelia,1.3904230363924988
+Artem_Dovbyk,Artem Dovbyk,Olivier_Giroud,Olivier Giroud,1.1946990601795957,Lukáš_Haraslín,Lukáš Haraslín,1.422026144701541,Andrej_Kramarić,Andrej Kramarić,1.764165707224483
+Strahinja_Pavlović,Strahinja Pavlović,Jakub_Moder,Jakub Moder,0.9630353919973864,Ladislav_Krejčí,Ladislav Krejčí,1.1226028114194033,Arthur_Theate,Arthur Theate,1.2287014702961077
+Ondřej_Lingr,Ondřej Lingr,Mattia_Zaccagni,Mattia Zaccagni,1.0757066280892895,Leroy_Sané,Leroy Sané,1.2853143496720383,Nélson_Cabral_Semedo,Nélson Cabral Semedo,1.3180276736017635
+Ivan_Schranz,Ivan Schranz,Nicola_Zalewski,Nicola Zalewski,0.7155054615865697,Federico_Dimarco,Federico Dimarco,0.756085132127413,Andrija_Živković,Andrija Živković,0.845801907514299
+Lukáš_Provod,Lukáš Provod,Mikel_Merino_Zazón,Mikel Merino Zazón,0.9137675483163676,Georgiy_Sudakov,Georgiy Sudakov,0.9335047140709138,Sergej_Milinković_Savić,Sergej Milinković-Savić,1.0004558955894831
+Jindřich_Staněk,Jindřich Staněk,Jan_Oblak,Jan Oblak,1.0485128137488018,Giorgi_Mamardashvili,Giorgi Mamardashvili,1.114348877060403,Angus_Gunn,Angus Gunn,1.2789325104775349
+Veljko_Birmančević,Veljko Birmančević,David_Jurásek,David Jurásek,2.0364482123008036,Xherdan_Shaqiri,Xherdan Shaqiri,2.2304591648861503,Vitalii_Mykolenko,Vitalii Mykolenko,2.3194592434798627
+Erik_Janža,Erik Janža,Andrew_Robertson,Andrew Robertson,1.3278143219907383,Thomas_Delaney,Thomas Delaney,1.5200979556247562,Petar_Stojanović,Petar Stojanović,1.5926147928295218
+Pavel_Šulc,Pavel Šulc,Mario_Pašalić,Mario Pašalić,1.2361204197840743,Nélson_Cabral_Semedo,Nélson Cabral Semedo,1.2526046454080457,Marcus_Thuram,Marcus Thuram,1.3277518134481447
+Adam_Hložek,Adam Hložek,Chris_Führich,Chris Führich,0.8680044987441893,José_Diogo_Dalot_Teixeira,José Diogo Dalot Teixeira,1.6440366237112998,Steven_Bergwijn,Steven Bergwijn,1.964281250569219
+Florin_Constantin_Niţă,Florin Constantin Niţă,Jan_Oblak,Jan Oblak,0.8069150004968516,Giorgi_Mamardashvili,Giorgi Mamardashvili,0.8323789182051663,Jindřich_Staněk,Jindřich Staněk,1.2800392277526003
+Ladislav_Krejčí,Ladislav Krejčí,Arthur_Theate,Arthur Theate,0.7475349755115317,Maximilian_Wöber,Maximilian Wöber,0.7928991150964141,Kevin_Danso,Kevin Danso,0.8366907450264379
+Luka_Ivanušec,Luka Ivanušec,Jan_Kuchta,Jan Kuchta,1.8040704235202947,Valentin_Mihai_Mihăilă,Valentin Mihai Mihăilă,2.198453612293962,Eberechi_Eze,Eberechi Eze,2.1987313750533106
+Ianis_Hagi,Ianis Hagi,Federico_Chiesa,Federico Chiesa,0.9535512355978896,Heorhii_Tsitaishvili,Heorhii Tsitaishvili,1.1198901495042144,Romano_Schmid,Romano Schmid,1.267243599742468
+Lovro_Majer,Lovro Majer,Kobbie_Mainoo,Kobbie Mainoo,1.218417102130176,Mario_Pašalić,Mario Pašalić,1.2321721056738326,Lorenzo_Pellegrini,Lorenzo Pellegrini,1.2580298284402058
+Josip_Juranović,Josip Juranović,Philipp_Mwene,Philipp Mwene,1.0726686915789168,Romano_Schmid,Romano Schmid,1.1752836154728592,Jesús_Navas_González,Jesús Navas González,1.292587127691467
+Leonidas_Stergiou,Leonidas Stergiou,Thomas_Delaney,Thomas Delaney,2.0463579320421066,Jon_Gorenc_Stankovič,Jon Gorenc Stankovič,2.093800653676565,Barnabás_Varga,Barnabás Varga,2.3240144408819488
+Conor_Gallagher,Conor Gallagher,Billy_Gilmour,Billy Gilmour,0.7996074762588995,Anzor_Mekvabishvili,Anzor Mekvabishvili,1.0079913338449575,Salih_Özcan,Salih Özcan,1.0112528494645432
+Jakub_Moder,Jakub Moder,Ádám_Nagy,Ádám Nagy,0.648767046394716,Maximilian_Wöber,Maximilian Wöber,0.8373522277810775,Strahinja_Pavlović,Strahinja Pavlović,0.9630353919973864
+Jan_Kuchta,Jan Kuchta,Andriy_Yarmolenko,Andriy Yarmolenko,1.7620576717804062,Luka_Ivanušec,Luka Ivanušec,1.8040704235202947,Steven_Bergwijn,Steven Bergwijn,2.0280404523311106
+Taulant_Sulejmanov,Taulant Sulejmanov,Denis_Mihai_Drăguş,Denis Mihai Drăguş,1.2606717615614407,Jakub_Piotrowski,Jakub Piotrowski,1.4220202549502599,Mikkel_Damsgaard,Mikkel Damsgaard,1.4700078995250097
+Yusuf_Yazıcı,Yusuf Yazıcı,Taras_Wiktorowicz_Romanczuk,Taras Wiktorowicz Romanczuk,1.1530016717595606,Gianluca_Mancini,Gianluca Mancini,1.2693525584917864,Conor_Gallagher,Conor Gallagher,1.3078917904996017
+Oleksandr_Svatok,Oleksandr Svatok,Paweł_Dawidowicz,Paweł Dawidowicz,1.4179304874704561,Nika_Kvekveskiri,Nika Kvekveskiri,2.0108220744793153,Berat_Djimsiti,Berat Djimsiti,2.0845470073671395
+Ivan_Ilić,Ivan Ilić,Marcelo_Brozović,Marcelo Brozović,0.8019980307406186,Bryan_Cristante,Bryan Cristante,0.8401692651731301,Nicolas_Seiwald,Nicolas Seiwald,0.8933654909093077
+Fehmi_Mert_Günok,Fehmi Mert Günok,Thomas_Strakosha,Thomas Strakosha,0.7758734771528315,Jan_Oblak,Jan Oblak,0.9226289508681255,Jindřich_Staněk,Jindřich Staněk,1.449880719679231
+Ruben_Vargas,Ruben Vargas,Jeremy_Doku,Jeremy Doku,1.0627026300943458,Dan_Ndoye,Dan Ndoye,1.2062314081859262,Lamine_Yamal_Nasraoui_Ebana,Lamine Yamal Nasraoui Ebana,1.218828578521132
+Ferdi_Erenay_Kadıoğlu,Ferdi Erenay Kadıoğlu,Michel_Aebischer,Michel Aebischer,0.8486227471604689,João_Pedro_Cavaco_Cancelo,João Pedro Cavaco Cancelo,1.017754648802612,Kieran_Trippier,Kieran Trippier,1.0514588801658795
+Altay_Bayındır,Altay Bayındır,Koen_Casteels,Koen Casteels,1.1927603050411109,Gianluigi_Donnarumma,Gianluigi Donnarumma,1.76657397454215,Mike_Maignan,Mike Maignan,1.8279783438632016
+Pedro_González_López,Pedro González López,Xavi_Simons,Xavi Simons,1.4853151583057913,Daniel_Olmo_Carvajal,Daniel Olmo Carvajal,1.5541348725958022,Alejandro_Grimaldo_García,Alejandro Grimaldo García,1.7664620970267435
+Jude_Bellingham,Jude Bellingham,Vitor_Machado_Ferreira,Vitor Machado Ferreira,0.9952730821439246,Theo_Bernard_François_Hernández,Theo Bernard François Hernández,1.1773287134303905,NGolo_Kanté,N'Golo Kanté,1.2167019199144575
+Paweł_Dawidowicz,Paweł Dawidowicz,Oleksandr_Svatok,Oleksandr Svatok,1.4179304874704561,Berat_Djimsiti,Berat Djimsiti,1.5951014802616825,Jan_Vertonghen,Jan Vertonghen,2.0258222138055992
+Marius_Mihai_Marin,Marius Mihai Marin,Attila_Szalai,Attila Szalai,1.1161388697346024,Tomáš_Holeš,Tomáš Holeš,1.2802781524772904,Scott_McKenna,Scott McKenna,1.3103762210672665
+Davide_Frattesi,Davide Frattesi,Orkun_Kökçü,Orkun Kökçü,1.3988689695657872,Álvaro_Borja_Morata_Martín,Álvaro Borja Morata Martín,1.4133370967636354,Juraj_Kucka,Juraj Kucka,1.5542596240648776
+Jure_Balkovec,Jure Balkovec,Srđan_Mijailović,Srđan Mijailović,2.0138364340493076,Erik_Janža,Erik Janža,2.1833035042595412,Thomas_Delaney,Thomas Delaney,2.200146819809204
+Billy_Gilmour,Billy Gilmour,Conor_Gallagher,Conor Gallagher,0.7996074762588995,Nicolò_Fagioli,Nicolò Fagioli,0.9350611170098913,Bryan_Cristante,Bryan Cristante,0.9429279335294989
+Jan_Mlakar,Jan Mlakar,Milos_Kerkez,Milos Kerkez,0.7994541012185256,Scott_McTominay,Scott McTominay,1.4310850562542385,Denis_Mihai_Drăguş,Denis Mihai Drăguş,1.4649110639276508
+Mateo_Retegui,Mateo Retegui,Rey_Manaj,Rey Manaj,1.331015566256268,Kwadwo_Duah,Kwadwo Duah,1.4631045686684812,Vincent_Sierro,Vincent Sierro,1.556489868977395
+Denis_Mihai_Drăguş,Denis Mihai Drăguş,Taulant_Sulejmanov,Taulant Sulejmanov,1.2606717615614407,Jarrod_Bowen,Jarrod Bowen,1.3080010519991847,Yussuf_Yurary_Poulsen,Yussuf Yurary Poulsen,1.3862375507674818
+Andraž_Šporar,Andraž Šporar,Georges_Mikautadze,Georges Mikautadze,1.273646167116285,Jarrod_Bowen,Jarrod Bowen,1.4021259249772402,David_Strelec,David Strelec,1.4970479128761578
+Endre_Botka,Endre Botka,Elseid_Hysaj,Elseid Hysaj,1.3879207889886669,Marius_Mihai_Marin,Marius Mihai Marin,1.4493464086863976,Silvan_Widmer,Silvan Widmer,1.5728817870842735
+Andrei_Burcă_Andonie,Andrei Burcă Andonie,Jaka_Bijol,Jaka Bijol,0.7178487926227799,Vanja_Drkušić,Vanja Drkušić,0.7718840401603736,Jack_Hendry,Jack Hendry,0.9453842323040244
+Adam_Gnezda_Čerin,Adam Gnezda Čerin,Alexander_Hartmann_Bah,Alexander Hartmann Bah,0.663106056794287,Joey_Veerman,Joey Veerman,1.0829986321277703,Oleksandr_Zinchenko,Oleksandr Zinchenko,1.2519881034549043
+Nedim_Bajrami,Nedim Bajrami,Youssouf_Fofana,Youssouf Fofana,0.9657074728375568,Ondrej_Duda,Ondrej Duda,1.0146775931138152,Taras_Stepanenko,Taras Stepanenko,1.0309413461823596
+Micky_van_de_Ven,Micky van de Ven,Răzvan_Gabriel_Marin,Răzvan Gabriel Marin,1.016497649482585,Alexander_Prass,Alexander Prass,1.2873859461587178,Patrick_Wimmer,Patrick Wimmer,1.3514648194773407
+Jeremie_Frimpong,Jeremie Frimpong,Andrea_Cambiaso,Andrea Cambiaso,1.0632184838091618,Roman_Yaremchuk,Roman Yaremchuk,1.2831357094299733,Marcus_Thuram,Marcus Thuram,1.4116370465562869
+Diogo_Meireles_Costa,Diogo Meireles Costa,Mike_Maignan,Mike Maignan,1.11691166855758,Yann_Sommer,Yann Sommer,1.1434222629945687,Gianluigi_Donnarumma,Gianluigi Donnarumma,1.161849216015975
+Mojmír_Chytil,Mojmír Chytil,David_Jurásek,David Jurásek,2.150863487759619,Ante_Budimir,Ante Budimir,2.15406956212396,Filip_Kostić,Filip Kostić,2.3668035827231146
+Joško_Gvardiol,Joško Gvardiol,Marcelo_Brozović,Marcelo Brozović,0.6332739812689336,João_Maria_Lobo_Alves_Palhinha_Gonçalves,João Maria Lobo Alves Palhinha Gonçalves,0.8250464311240239,Mykola_Shaparenko,Mykola Shaparenko,0.8598824487753702
+Georges_Mikautadze,Georges Mikautadze,Roland_Sallai,Roland Sallai,0.816186334347465,Jesús_Navas_González,Jesús Navas González,1.057631295754574,Andraž_Šporar,Andraž Šporar,1.273646167116285
+Patrick_Wimmer,Patrick Wimmer,Eberechi_Eze,Eberechi Eze,1.1726927045151567,Petar_Stojanović,Petar Stojanović,1.1911207277468732,Alexander_Prass,Alexander Prass,1.2086406952004134
+Kacper_Urbanski,Kacper Urbanski,Luka_Sučić,Luka Sučić,0.8703075516879548,Lorenzo_Pellegrini,Lorenzo Pellegrini,1.25435893055748,Orel_Mangala,Orel Mangala,1.2982244390884405
+Marc_Guehi,Marc Guehi,Kléper_Laveran_Lima_Ferreira,Kléper Laveran Lima Ferreira,0.7143617378653939,Rúben_Santos_Gato_Alves_Dias,Rúben Santos Gato Alves Dias,0.9657627581270507,William_Saliba,William Saliba,1.0705150024353312
+Florinel_Teodor_Coman,Florinel Teodor Coman,Romano_Schmid,Romano Schmid,1.191285595328432,David_Raum,David Raum,1.3676050141442566,Qazim_Laçi,Qazim Laçi,1.3830012773046945
+Nicușor_Silviu_Bancu,Nicușor Silviu Bancu,Žan_Karničnik,Žan Karničnik,1.0104898468831474,Petar_Stojanović,Petar Stojanović,1.0641799616904586,Dávid_Hancko,Dávid Hancko,1.1373480606825417
+Vitor_Machado_Ferreira,Vitor Machado Ferreira,Nicolò_Barella,Nicolò Barella,0.7454625951141747,Jerdy_Schouten,Jerdy Schouten,0.9199586121732257,Hakan_Çalhanoğlu,Hakan Çalhanoğlu,0.9283081327177273
+Róbert_Boženík,Róbert Boženík,Krzysztof_Piątek,Krzysztof Piątek,1.1985067991561136,Gianluca_Scamacca,Gianluca Scamacca,1.381805745608927,Rasmus_Winther_Højlund,Rasmus Winther Højlund,1.6796244068007173
+David_Doudera,David Doudera,Kieran_Tierney,Kieran Tierney,1.293508624456596,Attila_Fiola,Attila Fiola,1.3908601660469018,Ryan_Porteous,Ryan Porteous,1.6133256814100998
+Tomáš_Suslov,Tomáš Suslov,Dennis_Man,Dennis Man,1.0973568395367912,Dušan_Tadić,Dušan Tadić,1.1297352970927517,Khvicha_Kvaratskhelia,Khvicha Kvaratskhelia,1.1893722520165624
+Armando_Broja,Armando Broja,Thomas_Delaney,Thomas Delaney,2.832228531759746,Muhammed_Kerem_Aktürkoğlu,Muhammed Kerem Aktürkoğlu,2.9928354262405787,Mohamed_Zeki_Amdouni,Mohamed Zeki Amdouni,3.0210126987951025
+Josip_Šutalo,Josip Šutalo,Riccardo_Calafiori,Riccardo Calafiori,0.8859492730808577,Nikola_Milenković,Nikola Milenković,1.0511027209894581,Andreas_Christensen,Andreas Christensen,1.0741710954692758
+Bart_Verbruggen,Bart Verbruggen,Patrick_Pentz,Patrick Pentz,0.963231686221183,Yann_Sommer,Yann Sommer,1.2218560423245433,Unai_Simón_Mendibil,Unai Simón Mendibil,1.2794163365893303
+Anatolii_Trubin,Anatolii Trubin,Kasper_Schmeichel,Kasper Schmeichel,0.9262911937072283,Yann_Sommer,Yann Sommer,1.1394685489683265,Gianluigi_Donnarumma,Gianluigi Donnarumma,1.1510448613818862
+Lawrence_Shankland,Lawrence Shankland,Martin_Ádám,Martin Ádám,2.205113164653141,Lukáš_Haraslín,Lukáš Haraslín,2.2825693762612946,Stuart_Armstrong,Stuart Armstrong,2.343077764222877
+Khvicha_Kvaratskhelia,Khvicha Kvaratskhelia,Alejandro_Grimaldo_García,Alejandro Grimaldo García,0.8901474292482774,Rafael_Alexandre_Conceição_Leão,Rafael Alexandre Conceição Leão,1.020359752810576,Donyell_Malen,Donyell Malen,1.0255472480503758
+Benjamin_Šeško,Benjamin Šeško,Rey_Manaj,Rey Manaj,1.2725253249369854,Denis_Mihai_Drăguş,Denis Mihai Drăguş,1.499565391408353,Vincent_Sierro,Vincent Sierro,1.7714192835305294
+Nicolò_Fagioli,Nicolò Fagioli,Youssouf_Fofana,Youssouf Fofana,0.9134659879937401,Bryan_Cristante,Bryan Cristante,0.9187623165240881,Billy_Gilmour,Billy Gilmour,0.9350611170098913
+Georgiy_Sudakov,Georgiy Sudakov,Yannick_Ferreira_Carrasco,Yannick Ferreira Carrasco,0.901081101925494,Lukáš_Provod,Lukáš Provod,0.9335047140709138,Joey_Veerman,Joey Veerman,0.9955475494406202
+Illia_Zabarnyi,Illia Zabarnyi,Kevin_Danso,Kevin Danso,0.9303531833394725,Denis_Vavro,Denis Vavro,1.1128826720328606,Zeno_Debast,Zeno Debast,1.1702043266654782
+Matěj_Jurásek,Matěj Jurásek,Stuart_Armstrong,Stuart Armstrong,1.5413467499425217,Thomas_Müller,Thomas Müller,1.7629878903575904,Ivan_Perišić,Ivan Perišić,2.08081189854888
+Xavi_Simons,Xavi Simons,Daniel_Olmo_Carvajal,Daniel Olmo Carvajal,0.8070956668142643,Kevin_De_Bruyne,Kevin De Bruyne,1.4409223072948323,Pedro_González_López,Pedro González López,1.4853151583057913
+Bradley_Barcola,Bradley Barcola,Pedro_González_López,Pedro González López,2.046983163859281,Yunus_Akgün,Yunus Akgün,2.4539164847429786,Rafael_Alexandre_Conceição_Leão,Rafael Alexandre Conceição Leão,2.4904809008717437
+Nicolas_Seiwald,Nicolas Seiwald,Nicolò_Barella,Nicolò Barella,0.7212377572331884,Marcelo_Brozović,Marcelo Brozović,0.8496017955341353,Robert_Andrich,Robert Andrich,0.8714142525328664
+Cole_Palmer,Cole Palmer,Dušan_Tadić,Dušan Tadić,1.0034111514012425,Fabian_Rieder,Fabian Rieder,1.132658652865878,Christoph_Baumgartner,Christoph Baumgartner,1.3717836121267566
+Mykhailo_Mudryk,Mykhailo Mudryk,Tomáš_Suslov,Tomáš Suslov,1.508566833189447,Ivan_Perišić,Ivan Perišić,1.751114610032306,Vitalii_Mykolenko,Vitalii Mykolenko,1.7881284105509156
+Luka_Sučić,Luka Sučić,Kacper_Urbanski,Kacper Urbanski,0.8703075516879548,João_Neves,João Neves,1.0868888075259258,Pascal_Groß,Pascal Groß,1.1551995423207062
+Alexander_Prass,Alexander Prass,Petar_Stojanović,Petar Stojanović,0.8899622296259505,Andrew_Robertson,Andrew Robertson,0.9209480958422759,Przemysław_Frankowski,Przemysław Frankowski,0.9551233592069415
+Jamal_Musiala,Jamal Musiala,Florian_Wirtz,Florian Wirtz,0.6190221815189596,Bernardo_Mota_Veiga_de_Carvalho_e_Silva,Bernardo Mota Veiga de Carvalho e Silva,1.3149563055709308,Kai_Havertz,Kai Havertz,1.3312544268881463
+Radu_Drăgușin,Radu Drăgușin,Arlind_Afrim_Ajeti,Arlind Afrim Ajeti,0.6873150440775494,Jaka_Bijol,Jaka Bijol,0.9281834546614336,Willi_Orban,Willi Orban,0.9421737816023886
+Francisco_Fernandes_Conceição,Francisco Fernandes Conceição,Dan_Ndoye,Dan Ndoye,1.0310273167758426,Nicholas_Williams_Arthuer,Nicholas Williams Arthuer,1.0568036853427512,Andrej_Kramarić,Andrej Kramarić,1.0899084450290206
+Florian_Wirtz,Florian Wirtz,Jamal_Musiala,Jamal Musiala,0.6190221815189596,İlkay_Gündoğan,İlkay Gündoğan,1.0754927709188395,Bernardo_Mota_Veiga_de_Carvalho_e_Silva,Bernardo Mota Veiga de Carvalho e Silva,1.1292355668022942
+Lazar_Samardžić,Lazar Samardžić,Youssouf_Fofana,Youssouf Fofana,1.678338759808874,Eberechi_Eze,Eberechi Eze,1.693708400384302,Nedim_Bajrami,Nedim Bajrami,1.7257140899583125
+Matheus_Luiz_Nunes,Matheus Luiz Nunes,Dodi_Lukebakio,Dodi Lukebakio,1.0333645697424805,Leandro_Trossard,Leandro Trossard,1.2979885807617142,Mikel_Oyarzabal_Ugarte,Mikel Oyarzabal Ugarte,1.306862148658751
+Márton_Dárdai,Márton Dárdai,Kieran_Tierney,Kieran Tierney,1.49365306358751,Ryan_Porteous,Ryan Porteous,1.5338437621513592,Andrei_Burcă_Andonie,Andrei Burcă Andonie,1.6262546374251232
+Nuno_Mendes,Nuno Mendes,Granit_Xhaka,Granit Xhaka,0.7281529120681224,Aurélien_Djani_Tchouaméni,Aurélien Djani Tchouaméni,1.0428822793736559,Antonio_Rüdiger,Antonio Rüdiger,1.0437655685839122
+Alejandro_Baena_Rodríguez,Alejandro Baena Rodríguez,Kacper_Urbanski,Kacper Urbanski,2.469472583999457,Fermin_Lopez_Marin,Fermin Lopez Marin,2.47680543205878,Nika_Kvekveskiri,Nika Kvekveskiri,2.5814619032392243
+Jasir_Asani,Jasir Asani,Tomáš_Souček,Tomáš Souček,1.4992012680548432,Roland_Sallai,Roland Sallai,1.6400548991029589,Nicolae_Claudiu_Stanciu,Nicolae Claudiu Stanciu,1.7795037175946367
+Giorgi_Kochorashvili,Giorgi Kochorashvili,José_Ignacio_Fernández_Iglesias,José Ignacio Fernández Iglesias,0.8232194998708756,Maximilian_Wöber,Maximilian Wöber,0.8851872678382012,Kevin_Danso,Kevin Danso,0.9188418703431186
+Daniel_Vivian_Moreno,Daniel Vivian Moreno,Gernot_Trauner,Gernot Trauner,1.0457042400076175,Samet_Akaydin,Samet Akaydin,1.190708935298753,Milos_Veljkovic,Milos Veljkovic,1.2060418245019149
+Riccardo_Calafiori,Riccardo Calafiori,Andreas_Christensen,Andreas Christensen,0.8458582784401593,Josip_Šutalo,Josip Šutalo,0.8859492730808577,Jonathan_Tah,Jonathan Tah,0.962245542327512
+Gonçalo_Bernardo_Inácio,Gonçalo Bernardo Inácio,António_João_Pereira_Albuquerque_Tavares_Silva,António João Pereira Albuquerque Tavares Silva,1.6440023152452419,Eduardo_Camavinga,Eduardo Camavinga,2.720505247748843,Norbert_Gyömbér,Norbert Gyömbér,2.8320193431527594
+András_Schäfer,András Schäfer,Lutsharel_Geertruida,Lutsharel Geertruida,0.9044344050128947,Matteo_Darmian,Matteo Darmian,0.9328764107731806,Oleksandr_Zinchenko,Oleksandr Zinchenko,0.9915553165551747
+Arthur_Theate,Arthur Theate,Ladislav_Krejčí,Ladislav Krejčí,0.7475349755115314,Samet_Akaydin,Samet Akaydin,0.9914918864979624,Kevin_Danso,Kevin Danso,1.0172653874686308
+David_Strelec,David Strelec,Andraž_Šporar,Andraž Šporar,1.4970479128761578,Georges_Mikautadze,Georges Mikautadze,1.7323573275339812,Roland_Sallai,Roland Sallai,1.7333515428294208
+Jakub_Piotr_Kiwior,Jakub Piotr Kiwior,Žan_Karničnik,Žan Karničnik,1.218885299749093,Mario_Mitaj,Mario Mitaj,1.330998170923747,Nicușor_Silviu_Bancu,Nicușor Silviu Bancu,1.4064658281485456
+Zuriko_Davitashvili,Zuriko Davitashvili,Andrea_Cambiaso,Andrea Cambiaso,1.5987638752675035,Lovro_Majer,Lovro Majer,1.8308063374939771,László_Kleinheisler,László Kleinheisler,1.870894011823786
+Bogdan_Racovițan,Bogdan Racovițan,Jan_Bednarek,Jan Bednarek,1.0627508173491038,Solomon_Kverkvelia,Solomon Kverkvelia,1.1564056616819534,Scott_McKenna,Scott McKenna,1.2938497335080743
+Dan_Ndoye,Dan Ndoye,Pedro_Lomba_Neto,Pedro Lomba Neto,0.8201763754840036,Leandro_Trossard,Leandro Trossard,1.005315035368601,Francisco_Fernandes_Conceição,Francisco Fernandes Conceição,1.0310273167758426
+Yukhym_Konoplya,Yukhym Konoplya,Mikkel_Damsgaard,Mikkel Damsgaard,1.004917826484781,Aleksandar_Mitrović,Aleksandar Mitrović,1.335589145382883,Adam_Gnezda_Čerin,Adam Gnezda Čerin,1.389307564003111
+Oleksandr_Tymchyk,Oleksandr Tymchyk,Jesús_Navas_González,Jesús Navas González,1.0000624378887046,Andrija_Živković,Andrija Živković,1.1091677024693196,Joakim_Mæhle,Joakim Mæhle,1.1907253833871925
+Matěj_Kovář,Matěj Kovář,Florin_Constantin_Niţă,Florin Constantin Niţă,2.41676714416147,Giorgi_Mamardashvili,Giorgi Mamardashvili,2.6158978521076164,Angus_Gunn,Angus Gunn,2.721159029892724
+Attila_Szalai,Attila Szalai,Tomáš_Holeš,Tomáš Holeš,1.089911540214013,Marius_Mihai_Marin,Marius Mihai Marin,1.1161388697346024,Elseid_Hysaj,Elseid Hysaj,1.1555271964852565
+Bendegúz_Bolla,Bendegúz Bolla,Anthony_Ralston,Anthony Ralston,1.1400535154890727,Vladimír_Coufal,Vladimír Coufal,1.494927582216161,Qazim_Laçi,Qazim Laçi,1.5832872130735522
+Nika_Kvekveskiri,Nika Kvekveskiri,Otar_Kiteishvili,Otar Kiteishvili,1.4371995664779833,Ezri_Konsa_Ngoyo,Ezri Konsa Ngoyo,1.5910310994659573,Yusuf_Yazıcı,Yusuf Yazıcı,1.6845603294103626
+Luka_Lochoshvili,Luka Lochoshvili,Przemysław_Frankowski,Przemysław Frankowski,1.4448044016058759,Otar_Kakabadze,Otar Kakabadze,1.4824385569735645,Petar_Stojanović,Petar Stojanović,1.5409214214260962
+Mohamed_Zeki_Amdouni,Mohamed Zeki Amdouni,Georginio_Wijnaldum,Georginio Wijnaldum,1.5950680284245515,Petr_Ševčík,Petr Ševčík,1.7823196796961438,Petar_Stojanović,Petar Stojanović,2.555039111967272
+Amadou_Onana,Amadou Onana,Jorge_Luiz_Frello_Filho,Jorge Luiz Frello Filho,0.46635057569723914,Nicolò_Barella,Nicolò Barella,0.6833348913099729,Morten_Hjulmand,Morten Hjulmand,0.9637089119838559
+Abdülkerim_Bardakcı,Abdülkerim Bardakcı,Samet_Akaydin,Samet Akaydin,0.9995153364443266,Arthur_Theate,Arthur Theate,1.0597167965230243,Milan_Škriniar,Milan Škriniar,1.0764806528387516
+Kwadwo_Duah,Kwadwo Duah,Vincent_Sierro,Vincent Sierro,1.1541352389579504,Mateo_Retegui,Mateo Retegui,1.4631045686684812,Rey_Manaj,Rey Manaj,1.4832179885104095
+Mario_Mitaj,Mario Mitaj,Jan_Bednarek,Jan Bednarek,1.2999054776539702,Jakub_Piotr_Kiwior,Jakub Piotr Kiwior,1.330998170923747,Grant_Campbell_Hanley,Grant Campbell Hanley,1.33597134431462
+Josip_Stanišić,Josip Stanišić,Giorgi_Chakvetadze,Giorgi Chakvetadze,0.8981558395674567,Alexander_Hartmann_Bah,Alexander Hartmann Bah,1.021633060815023,Peter_Pekarík,Peter Pekarík,1.0277393667355461
+Muhammed_Kerem_Aktürkoğlu,Muhammed Kerem Aktürkoğlu,Jasir_Asani,Jasir Asani,1.7964938179788679,David_Strelec,David Strelec,2.1876404479572207,Erik_Janža,Erik Janža,2.3679709865798344
+Fabian_Rieder,Fabian Rieder,Andriy_Yarmolenko,Andriy Yarmolenko,0.8845665447488186,Dušan_Tadić,Dušan Tadić,0.9009588998668818,Christoph_Baumgartner,Christoph Baumgartner,0.9909907471343636
+Nicola_Zalewski,Nicola Zalewski,Ivan_Schranz,Ivan Schranz,0.7155054615865697,Scott_McTominay,Scott McTominay,0.8820037408386708,Juraj_Kucka,Juraj Kucka,0.9196471708439544
+Andrea_Cambiaso,Andrea Cambiaso,Jeremie_Frimpong,Jeremie Frimpong,1.0632184838091618,Kenan_Yildiz,Kenan Yildiz,1.483017408297238,Pedro_Lomba_Neto,Pedro Lomba Neto,1.5434106442137427
+Rasmus_Winther_Højlund,Rasmus Winther Højlund,Roman_Yaremchuk,Roman Yaremchuk,1.018068333538559,Jonas_Older_Wind,Jonas Older Wind,1.1595972811273596,Cristiano_Ronaldo_dos_Santos_Aveiro,Cristiano Ronaldo dos Santos Aveiro,1.218975661293637
+Srđan_Mijailović,Srđan Mijailović,Jure_Balkovec,Jure Balkovec,2.0138364340493076,Jan_Mlakar,Jan Mlakar,2.2108802733746153,Anthony_Ralston,Anthony Ralston,2.321575151948494
+Johan_Bakayoko,Johan Bakayoko,Antonín_Barák,Antonín Barák,1.7235980542836287,Dan_Ndoye,Dan Ndoye,1.836620511542371,Patrik_Schick,Patrik Schick,1.8445087411937633
+Dennis_Man,Dennis Man,Federico_Chiesa,Federico Chiesa,1.089885701428581,Tomáš_Suslov,Tomáš Suslov,1.0973568395367912,Marcel_Sabitzer,Marcel Sabitzer,1.1205291350153843
+Kristjan_Asllani,Kristjan Asllani,Joey_Veerman,Joey Veerman,0.9534875552374138,Oleksandr_Zinchenko,Oleksandr Zinchenko,1.2634857229499652,Adam_Gnezda_Čerin,Adam Gnezda Čerin,1.265100836092229
+Victor_Bernth_Kristansen,Victor Bernth Kristansen,László_Bénes,László Bénes,0.6540067237980817,Andreas_Skov_Olsen,Andreas Skov Olsen,0.8564468851200505,Ivan_Schranz,Ivan Schranz,0.9476320867703811
+Nicholas_Williams_Arthuer,Nicholas Williams Arthuer,Lamine_Yamal_Nasraoui_Ebana,Lamine Yamal Nasraoui Ebana,0.9760565602891399,Francisco_Fernandes_Conceição,Francisco Fernandes Conceição,1.0568036853427512,Ruben_Vargas,Ruben Vargas,1.596481114945195
+Valentin_Mihai_Mihăilă,Valentin Mihai Mihăilă,Eberechi_Eze,Eberechi Eze,1.496512495075106,Ryan_Christie,Ryan Christie,1.5590646152760634,Peter_Pekarík,Peter Pekarík,1.600307274603568
+İsmail_Yüksek,İsmail Yüksek,Lutsharel_Geertruida,Lutsharel Geertruida,1.0282944926647022,Martín_Zubimendi_Ibáñez,Martín Zubimendi Ibáñez,1.0330626139447645,Giorgi_Kochorashvili,Giorgi Kochorashvili,1.1156222169871204
+Robin_Hranáč,Robin Hranáč,Jack_Hendry,Jack Hendry,1.0248880539028689,Zeno_Debast,Zeno Debast,1.0590478060461401,Scott_McKenna,Scott McKenna,1.1117025930474322
+Adam_Obert,Adam Obert,Iván_Balliu_Campeny,Iván Balliu Campeny,1.8579050215870272,Attila_Fiola,Attila Fiola,2.00642170338498,Mert_Müldür,Mert Müldür,2.010521866212187
+Milos_Kerkez,Milos Kerkez,Jan_Mlakar,Jan Mlakar,0.7994541012185256,Scott_McTominay,Scott McTominay,1.0558517240377607,Nicola_Zalewski,Nicola Zalewski,1.3046625772087097
+Kobbie_Mainoo,Kobbie Mainoo,İlkay_Gündoğan,İlkay Gündoğan,0.9645598677268822,Bernardo_Mota_Veiga_de_Carvalho_e_Silva,Bernardo Mota Veiga de Carvalho e Silva,1.0225771263534182,Florian_Wirtz,Florian Wirtz,1.1302140087666284
+Darius_Dumitru_Olaru,Darius Dumitru Olaru,Sebastian_Szymański,Sebastian Szymański,1.2117434828230595,Lukáš_Provod,Lukáš Provod,1.2754451834144376,Sergej_Milinković_Savić,Sergej Milinković-Savić,1.3790441273802279
+Giorgi_Mamardashvili,Giorgi Mamardashvili,Florin_Constantin_Niţă,Florin Constantin Niţă,0.8323789182051663,Jan_Oblak,Jan Oblak,0.8414262390935466,Jindřich_Staněk,Jindřich Staněk,1.114348877060403
+Zeno_Debast,Zeno Debast,Kevin_Danso,Kevin Danso,0.9861758922651284,Robin_Hranáč,Robin Hranáč,1.0590478060461401,Illia_Zabarnyi,Illia Zabarnyi,1.1702043266654782
+Arda_Güler,Arda Güler,Maximilian_Mittelstädt,Maximilian Mittelstädt,0.7932825948524921,Daniel_Olmo_Carvajal,Daniel Olmo Carvajal,1.0444780062673413,Christian_Dannemann_Eriksen,Christian Dannemann Eriksen,1.0743518954868743
+Deian_Cristian_Sorescu,Deian Cristian Sorescu,Nicușor_Silviu_Bancu,Nicușor Silviu Bancu,1.7942782025714756,Petar_Stojanović,Petar Stojanović,1.9352541257889153,Andrei_Florin_Ratiu,Andrei Florin Ratiu,1.9689966180501908
+Samet_Akaydin,Samet Akaydin,Milos_Veljkovic,Milos Veljkovic,0.5293460128092821,Jannik_Vestergaard,Jannik Vestergaard,0.8249039378253449,Giorgi_Kochorashvili,Giorgi Kochorashvili,0.9750161409374104
+Arbër_Hoxha,Arbër Hoxha,Leroy_Sané,Leroy Sané,1.6349680909132887,Václav_Černý,Václav Černý,1.6843933744181978,Ondřej_Lingr,Ondřej Lingr,1.7083535541403978
+Barış_Alper_Yılmaz,Barış Alper Yılmaz,Donyell_Malen,Donyell Malen,0.8144554351264807,Jeremy_Doku,Jeremy Doku,0.9729768808047873,Leandro_Trossard,Leandro Trossard,1.0420587936240793
+David_Jurásek,David Jurásek,Filip_Kostić,Filip Kostić,1.5113519705007832,Bendegúz_Bolla,Bendegúz Bolla,1.5857772028682158,Stuart_Armstrong,Stuart Armstrong,1.6352320260501625
+Sandro_Altunashvili,Sandro Altunashvili,Volodymyr_Brazhko,Volodymyr Brazhko,1.3621035157075685,Giorgi_Chakvetadze,Giorgi Chakvetadze,1.399214430202106,Taras_Stepanenko,Taras Stepanenko,1.4118403564635575
+Žan_Karničnik,Žan Karničnik,Nicușor_Silviu_Bancu,Nicușor Silviu Bancu,1.0104898468831474,Otar_Kakabadze,Otar Kakabadze,1.0992091322379016,Jakub_Piotr_Kiwior,Jakub Piotr Kiwior,1.218885299749093
+António_João_Pereira_Albuquerque_Tavares_Silva,António João Pereira Albuquerque Tavares Silva,Eduardo_Camavinga,Eduardo Camavinga,1.625161364280822,Gonçalo_Bernardo_Inácio,Gonçalo Bernardo Inácio,1.6440023152452419,Norbert_Gyömbér,Norbert Gyömbér,1.743519073600658
+João_Neves,João Neves,Pascal_Groß,Pascal Groß,0.7727917214213985,Luka_Sučić,Luka Sučić,1.0868888075259258,Orel_Mangala,Orel Mangala,1.1536266086506606
+Fermin_Lopez_Marin,Fermin Lopez Marin,Volodymyr_Brazhko,Volodymyr Brazhko,1.465043949268525,Sandro_Altunashvili,Sandro Altunashvili,1.785902273299135,Taras_Wiktorowicz_Romanczuk,Taras Wiktorowicz Romanczuk,1.843916263841433
+Volodymyr_Brazhko,Volodymyr Brazhko,Merih_Demiral,Merih Demiral,1.0030873993930025,András_Schäfer,András Schäfer,1.161437327956601,Sandro_Altunashvili,Sandro Altunashvili,1.3621035157075685
+Kenan_Yildiz,Kenan Yildiz,Kai_Havertz,Kai Havertz,0.8215899374345716,Nélson_Cabral_Semedo,Nélson Cabral Semedo,1.0539094281112604,Leroy_Sané,Leroy Sané,1.1372725429995834
+Vanja_Drkušić,Vanja Drkušić,Andrei_Burcă_Andonie,Andrei Burcă Andonie,0.7718840401603736,Jaka_Bijol,Jaka Bijol,0.805626504134057,Jack_Hendry,Jack Hendry,0.9952176430515943
+Anzor_Mekvabishvili,Anzor Mekvabishvili,Salih_Özcan,Salih Özcan,0.7479618833355769,Ylber_Ramadani,Ylber Ramadani,0.9375825239790636,Bryan_Cristante,Bryan Cristante,0.9571624805019455
+Martin_Ádám,Martin Ádám,Marko_Arnautović,Marko Arnautović,1.4109565285544345,Jarrod_Bowen,Jarrod Bowen,1.69949944037952,Ianis_Hagi,Ianis Hagi,1.7382481401267098
+Lamine_Yamal_Nasraoui_Ebana,Lamine Yamal Nasraoui Ebana,Nicholas_Williams_Arthuer,Nicholas Williams Arthuer,0.9760565602891399,Ruben_Vargas,Ruben Vargas,1.218828578521132,Jeremy_Doku,Jeremy Doku,1.2307566951864937
+Giorgi_Gvelesiani,Giorgi Gvelesiani,David_Doudera,David Doudera,1.8415589820681924,Ryan_Porteous,Ryan Porteous,2.402688782087584,Anatolii_Trubin,Anatolii Trubin,2.488310165154014
